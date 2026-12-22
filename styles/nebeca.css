@@ -814,3 +814,30 @@
   .cmp-review-loop__step + .cmp-review-loop__step::before { content: '↓'; left: 50%; top: calc(var(--spacing-24) * -0.9); }
   .cmp-guide-docs { grid-template-columns: 1fr; }
 }
+
+/* ============================================================
+ * Review 섹션의 태블릿 목업
+ * - 섹션 직계 자식에 걸리는 좌우 패딩을 없애 화면 이미지가 프레임 밖으로 나오지 않게 함
+ * - 스크롤 안내 마크: 모디팩토리 랜딩과 같은 플로팅(cmp-float, modube.css)
+ * ============================================================ */
+.cmp-section > .cmp-target-mockup { padding-inline: 0; }
+.cmp-target-mockup__hint {
+  position: absolute;
+  z-index: 3;
+  right: -32px;
+  bottom: 22%;
+  width: 64px;
+  height: auto;
+  pointer-events: none;
+  animation: cmp-float 3.6s ease-in-out infinite;
+}
+@media (prefers-reduced-motion: reduce) {
+  .cmp-target-mockup__hint { animation: none; }
+}
+@media (max-width: 1023px) {
+  .cmp-section > .cmp-target-mockup { margin-inline: var(--layout-padding-table); }
+  .cmp-target-mockup__hint { right: 0; }
+}
+
+/* 페이지 모음 배너 바로 다음 섹션 — 배너와 붙지 않게 위쪽 간격 */
+.cmp-bnr-full + .cmp-section { margin-top: var(--spacing-80); }
