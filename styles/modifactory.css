@@ -79,19 +79,22 @@
 .cmp-mf-problem p  { margin: 0; }
 .cmp-mf-problem__no { margin-right: var(--spacing-08); color: var(--color-primary500); }
 
-/* ---------- Solution ---------- */
-.cmp-mf-figure { margin-block: 0; }
+/* ---------- Solution ----------
+ * 흰 섹션 하나 안에서 블록 사이는 40px, 블록마다 위아래 16px 여백.
+ * 블록 사이 구분선은 모두비 Design System 과 같은 1px 선.
+ * 순서: 전체 화면 → 01 → 구분선 → 02 · 03 → 구분선 → 04
+ * ------------------------------------------------------------ */
+.cmp-mf-figure { margin: 0; }   /* figure 기본 좌우 여백(40px) 제거 */
 .cmp-mf-figure img { display: block; width: 100%; height: auto; }
-.cmp-mf-figure--overview { margin-bottom: var(--spacing-80); }
-.cmp-mf-figure--overview img { max-width: 960px; margin-inline: auto; }
+.cmp-section > .cmp-mf-figure { margin-inline: auto; }
+.cmp-mf-figure--overview { margin-bottom: var(--spacing-40); }
+.cmp-mf-figure--overview img { max-width: 900px; margin-inline: auto; }
 
-.cmp-mf-solution { margin-bottom: var(--spacing-80); }
-.cmp-mf-solution:last-child { margin-bottom: 0; }
+.cmp-mf-solution { padding-block: var(--spacing-16); margin-bottom: 0; }
 .cmp-mf-solution__head {
   display: flex;
   flex-direction: column;
-  gap: var(--spacing-08);
-  max-width: 800px;
+  gap: var(--spacing-12);
   margin-bottom: var(--spacing-40);
   color: var(--color-secondary700);
 }
@@ -99,28 +102,50 @@
 .cmp-mf-solution__head p  { margin: 0; }
 .cmp-mf-solution__label { color: var(--color-primary500); }
 
+/* 블록 사이 가로 구분선 */
+.cmp-mf-divider {
+  height: var(--bd-01);
+  margin-block: var(--spacing-40);
+  border: 0;
+  background: var(--color-secondary100);
+}
+.cmp-section > .cmp-mf-divider {
+  max-width: calc(var(--sz-1280) - var(--layout-padding-pc) * 2);
+  padding: 0;
+}
+
 .cmp-mf-solution-pair {
   position: relative;
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: var(--spacing-80);
-  margin-bottom: var(--spacing-80);
+  gap: calc(var(--spacing-80) * 2);   /* 세로선 양쪽으로 80px씩 */
+  padding-block: var(--spacing-16);
 }
+.cmp-mf-solution-pair .cmp-mf-solution { padding-block: 0; }
 /* Solution 02 · 03 사이 세로 구분선 */
 .cmp-mf-solution-pair::before {
   content: '';
   position: absolute;
-  top: 0;
-  bottom: 0;
+  top: var(--spacing-16);
+  bottom: var(--spacing-16);
   left: 50%;
   width: var(--bd-01);
   background: var(--color-secondary200);
 }
-.cmp-mf-solution-pair .cmp-mf-solution { margin-bottom: 0; }
+
+/* Solution 04 — 왼쪽 설명(424) / 오른쪽 이미지 두 장(736) */
+.cmp-mf-solution--row {
+  display: grid;
+  grid-template-columns: 424fr 736fr;
+  gap: var(--spacing-40);
+  align-items: start;
+  padding-bottom: 0;
+}
+.cmp-mf-solution--row .cmp-mf-solution__head { margin-bottom: 0; }
 .cmp-mf-structure {
   display: grid;
-  grid-template-columns: 633fr 527fr;
-  gap: var(--spacing-40);
+  grid-template-columns: 382fr 330fr;
+  gap: var(--spacing-24);
   align-items: start;
 }
 .cmp-mf-structure img { display: block; width: 100%; height: auto; }
@@ -255,6 +280,7 @@
   .cmp-mf-problems { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .cmp-mf-solution-pair,
   .cmp-mf-structure,
+  .cmp-mf-solution--row,
   .cmp-mf-spec,
   .cmp-mf-delivery,
   .cmp-mf-research,
