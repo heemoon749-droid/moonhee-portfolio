@@ -197,6 +197,21 @@
 .cmp-mf-landing__scroll::-webkit-scrollbar-thumb { background: rgba(27, 95, 201, 0.3); border-radius: 3px; }
 .cmp-mf-landing__scroll img { display: block; width: 100%; height: auto; }
 
+/* 스크롤 안내 마크 — 노트북 오른쪽에 띄움, 히어로 코멘트와 같은 플로팅(cmp-float) */
+.cmp-mf-landing__hint {
+  position: absolute;
+  z-index: 3;
+  right: var(--layout-padding-pc);
+  bottom: 22%;
+  width: 64px;
+  height: auto;
+  pointer-events: none;
+  animation: cmp-float 3.6s ease-in-out infinite;
+}
+@media (prefers-reduced-motion: reduce) {
+  .cmp-mf-landing__hint { animation: none; }
+}
+
 .cmp-mf-research,
 .cmp-mf-results {
   display: grid;
