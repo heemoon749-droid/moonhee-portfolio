@@ -8,12 +8,10 @@
 /* ============================================================
  * Eyebrow pill — modube.css 와 동일 스타일
  * ============================================================ */
+/* 아이브로우 — 배경 없이 포인트 컬러 글자만 */
 .cmp-history-eyebrow {
   display: inline-block;
-  background: var(--color-primary100);
-  color: var(--color-primary600);
-  border-radius: var(--radius-pill);
-  padding: var(--spacing-04) var(--spacing-16);
+  color: var(--color-primary500);
 }
 
 /* ============================================================
