@@ -244,6 +244,8 @@
 .cmp-mf-results__card { gap: var(--spacing-08); }
 .cmp-mf-results__card h3 { display: flex; align-items: center; gap: var(--spacing-12); margin: 0; color: var(--color-secondary900); }
 
+/* Achievement — 배경 없이 놓이므로 위쪽 안쪽 여백 제거 */
+.cmp-modifactory .cmp-achievement { padding-top: 0; }
 .cmp-mf-metric { color: var(--color-primary500); }
 
 /* ---------- Responsive ---------- */
