@@ -35,22 +35,55 @@
     /* 사인 곡선 — 출발과 도착이 완만하고 중간 속도가 낮아 급하게 보이지 않음 */
     const easeInOut = (t) => -(Math.cos(Math.PI * t) - 1) / 2;
 
-    const animateTo = (left) => {
+    /* 카드들을 한 겹 감싸 transform으로 움직임 — scrollLeft는 정수 픽셀 단위로 끊겨 보이지만
+       transform은 소수점 단위로 그려져, 손으로 끌어 넘길 때처럼 매끄럽게 이동함 */
+    const rail = document.createElement('div');
+    rail.className = 'cmp-gallery__rail';
+    while (track.firstChild) rail.appendChild(track.firstChild);
+    track.appendChild(rail);
+
+    let anim = null;   // { from, delta, start }
+
+    const visualLeft = (now) => {
+      const t = Math.min(1, (now - anim.start) / SLIDE_DURATION);
+      return { t, left: anim.from + anim.delta * easeInOut(t) };
+    };
+
+    /* 보이는 위치 그대로 실제 스크롤 위치에 반영하고 애니메이션 종료 */
+    const settle = (left) => {
       cancelAnimationFrame(rafId);
+      rail.style.transform = '';
+      rail.style.willChange = '';
+      track.scrollLeft = left;
+      track.style.scrollSnapType = '';
+      anim = null;
+    };
+
+    const animateTo = (left) => {
+      if (anim) settle(visualLeft(performance.now()).left);
       if (reduceMotion) { track.scrollLeft = left; return; }
       const from = track.scrollLeft;
       const delta = left - from;
       if (Math.abs(delta) < 1) return;
-      const start = performance.now();
-      track.style.scrollSnapType = 'none';   // 보간 중에는 스냅이 끼어들지 않게
+      const max = Math.max(1, track.scrollWidth - track.clientWidth);
+      anim = { from, delta, start: performance.now() };
+      track.style.scrollSnapType = 'none';   // 이동 중에는 스냅이 끼어들지 않게
+      rail.style.willChange = 'transform';
       const tick = (now) => {
-        const t = Math.min(1, (now - start) / SLIDE_DURATION);
-        track.scrollLeft = from + delta * easeInOut(t);
-        if (t < 1) rafId = requestAnimationFrame(tick);
-        else track.style.scrollSnapType = '';
+        if (!anim) return;
+        const v = visualLeft(now);
+        if (v.t >= 1) { settle(left); return; }
+        rail.style.transform = 'translate3d(' + (from - v.left) + 'px, 0, 0)';
+        fill.style.transform = 'scaleX(' + Math.min(1, Math.max(0, v.left / max)) + ')';
+        rafId = requestAnimationFrame(tick);
       };
       rafId = requestAnimationFrame(tick);
     };
+
+    /* 이동 중에 사용자가 직접 스크롤·터치하면 그 자리에서 멈추고 넘겨줌 */
+    ['wheel', 'touchstart', 'pointerdown'].forEach((type) => {
+      track.addEventListener(type, () => { if (anim) settle(visualLeft(performance.now()).left); }, { passive: true });
+    });
 
     /* 정지 위치는 두 곳: 처음 ↔ 끝. 한 번에 끝까지 넘긴 뒤 처음으로 되돌아옴 */
     const getStops = () => {
