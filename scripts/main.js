@@ -27,12 +27,13 @@
     /* 카드 인덱스 기반 이동 — 직접 보간해 부드럽게 넘김 */
     const cards = Array.from(track.querySelectorAll('.cmp-gallery__card'));
     const AUTO_INTERVAL = 2500;   // 자동 넘김 간격(ms)
-    const SLIDE_DURATION = 1200;  // 끝까지 넘어가는 시간(ms)
+    const SLIDE_DURATION = 1600;  // 끝까지 넘어가는 시간(ms)
     const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     let currentIndex = 0;
     let rafId = null;
 
-    const easeInOut = (t) => (t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2);
+    /* 사인 곡선 — 출발과 도착이 완만하고 중간 속도가 낮아 급하게 보이지 않음 */
+    const easeInOut = (t) => -(Math.cos(Math.PI * t) - 1) / 2;
 
     const animateTo = (left) => {
       cancelAnimationFrame(rafId);
