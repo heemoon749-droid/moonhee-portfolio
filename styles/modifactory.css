@@ -93,10 +93,21 @@
 .cmp-mf-solution__label { color: var(--color-primary500); }
 
 .cmp-mf-solution-pair {
+  position: relative;
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: var(--spacing-80);
   margin-bottom: var(--spacing-80);
+}
+/* Solution 02 · 03 사이 세로 구분선 */
+.cmp-mf-solution-pair::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  width: var(--bd-01);
+  background: var(--color-secondary200);
 }
 .cmp-mf-solution-pair .cmp-mf-solution { margin-bottom: 0; }
 .cmp-mf-structure {
@@ -220,6 +231,7 @@
   .cmp-mf-research,
   .cmp-mf-results { grid-template-columns: 1fr; }
   .cmp-mf-solution-pair { gap: var(--spacing-40); }
+  .cmp-mf-solution-pair::before { top: 50%; bottom: auto; left: 0; right: 0; width: auto; height: var(--bd-01); display: none; }
 }
 @media (max-width: 599px) {
   .cmp-mf-problems { grid-template-columns: 1fr; }
