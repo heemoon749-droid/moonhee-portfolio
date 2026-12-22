@@ -1,0 +1,296 @@
+/* ============================================================
+ * learning.css — 모두의러닝 상세 페이지
+ *
+ * 포커스: 40-60대 사용자 대상 '사용성 개선' 스토리
+ * 브랜드 컬러 언급 없이, 노트북 목업 + 5단계 플로우 카드로 전달.
+ * ============================================================ */
+
+/* ============================================================
+ * Hero — modube 스타일 오버라이드
+ * ============================================================ */
+.cmp-learning .cmp-modube-hero__stage::before {
+  background: #FDB515;
+}
+
+.cmp-learning-insight {
+  position: absolute;
+  left: 20%;
+  bottom: 26%;
+  z-index: 2;
+  background: rgba(255, 255, 255, 0.7);
+  border: var(--bd-02) solid var(--color-pure-white);
+  border-radius: var(--radius-16);
+  padding: var(--spacing-16) var(--spacing-24);
+  box-shadow: 20px 20px 20px rgba(224, 122, 95, 0.08);
+  color: var(--color-secondary900);
+  max-width: 280px;
+}
+
+/* ============================================================
+ * Background 섹션 — 배경 / 문제점 / 목표 카드
+ * ============================================================ */
+.cmp-learning-bg-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--spacing-24);
+}
+.cmp-learning-bg-card {
+  background: var(--color-secondary50);
+  border-radius: var(--radius-16);
+  padding: var(--spacing-24);
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-08);
+}
+.cmp-learning-bg-card--goal {
+  background: var(--color-primary100);
+}
+.cmp-learning-bg-card__label {
+  margin: 0;
+  color: var(--color-secondary500);
+}
+.cmp-learning-bg-card--goal .cmp-learning-bg-card__label {
+  color: var(--color-primary600);
+}
+.cmp-learning-bg-card p:last-child {
+  margin: 0;
+  color: var(--color-secondary700);
+}
+
+/* ============================================================
+ * Mega-Menu 비주얼 이미지
+ * ============================================================ */
+.cmp-megamenu-visual {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin-inline: auto;
+  margin-bottom: var(--spacing-40);
+}
+
+/* ============================================================
+ * Before/After Stack — 강의 목록·상세 비교
+ * ============================================================ */
+.cmp-ba-stack {
+  margin-bottom: 0;
+}
+.cmp-ba-stack__title {
+  margin: 0 0 var(--spacing-24);
+  color: var(--color-secondary700);
+}
+.cmp-ba-stack__pair {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--spacing-40);
+}
+.cmp-ba-stack__panel {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-08);
+}
+.cmp-ba-stack__panel img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.cmp-ba-stack__panel figcaption {
+  color: var(--color-secondary400);
+  text-align: center;
+}
+
+/* ============================================================
+ * Notebook mockup — 프레임 + 내부 스크롤 이미지 + 힌트 태그
+ * ============================================================ */
+.cmp-notebook-mockup {
+  position: relative;
+  width: 100%;
+  max-width: 1024px;
+  margin-inline: auto;
+  margin-bottom: var(--spacing-40);
+}
+.cmp-notebook-mockup__frame {
+  display: block;
+  width: 100%;
+  height: auto;
+  position: relative;
+  z-index: 2;
+  pointer-events: none;
+  user-select: none;
+}
+.cmp-notebook-mockup__scroll {
+  position: absolute;
+  /* 노트북 화면 내부 영역 — img_notebook02.png 에 맞춰 조정 */
+  top: calc(6.5% + 8px);
+  left: 14.5%;
+  right: 14.5%;
+  bottom: 14%;
+  overflow-y: auto;
+  overflow-x: hidden;
+  z-index: 1;
+  background: var(--color-pure-white);
+  scrollbar-width: thin;
+  scrollbar-color: rgba(224, 122, 95, 0.3) transparent;
+}
+.cmp-notebook-mockup__scroll::-webkit-scrollbar { width: 6px; }
+.cmp-notebook-mockup__scroll::-webkit-scrollbar-thumb {
+  background: rgba(224, 122, 95, 0.3);
+  border-radius: 3px;
+}
+.cmp-notebook-mockup__scroll img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* 내배카 목업과 동일한 힌트 위치 (absolute, bottom-right, 바운스) */
+.cmp-notebook-mockup__hint {
+  position: absolute;
+  bottom: 22%;
+  right: var(--spacing-16);
+  width: 64px;
+  height: auto;
+  z-index: 3;
+  pointer-events: none;
+  animation: notebook-hint-bounce 1.8s ease-in-out infinite;
+}
+@keyframes notebook-hint-bounce {
+  0%, 100% { transform: translateY(0); }
+  50%      { transform: translateY(6px); }
+}
+
+/* ============================================================
+ * 플로팅 솔루션 경로 — 카드 그리드
+ * 1행: intro (full width) / 2행: 3개 카드
+ * ============================================================ */
+.cmp-step-row {
+  list-style: none;
+  padding-block: 0;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--spacing-24);
+  align-items: stretch;
+}
+/* intro 카드 (full width) */
+.cmp-step-row__step:nth-child(1) { grid-column: 1 / -1; }
+.cmp-step-row__step {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  grid-template-areas:
+    "badge title"
+    "desc desc"
+    "thumb thumb";
+  column-gap: var(--spacing-12);
+  row-gap: var(--spacing-12);
+  align-items: center;
+  text-align: left;
+  padding: var(--spacing-24);
+  border-radius: var(--radius-16);
+  background: var(--color-pure-white);
+  box-shadow: var(--shadow-blur);
+  isolation: isolate;
+}
+.cmp-step-row__step > .cmp-step-row__badge { grid-area: badge; }
+.cmp-step-row__step > .cmp-step-row__title { grid-area: title; }
+.cmp-step-row__step > .cmp-step-row__thumb { grid-area: thumb; }
+.cmp-step-row__step > .cmp-step-row__desc  { grid-area: desc; }
+
+/* intro 카드는 뱃지 없음 — 단순 flex column 으로 리셋 */
+.cmp-step-row__step--intro {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+/* Ripple badge — 중앙 코랄 원 + 2겹 반투명 링 */
+.cmp-step-row__badge {
+  position: relative;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: var(--color-primary500);
+  color: var(--color-pure-white);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin: var(--spacing-08) 0;
+  flex-shrink: 0;
+  box-shadow: 0 8px 20px rgba(224, 122, 95, 0.3);
+}
+.cmp-step-row__badge::before,
+.cmp-step-row__badge::after {
+  content: '';
+  position: absolute;
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: -1;
+}
+.cmp-step-row__badge::before {
+  inset: -4px;
+  background: rgba(224, 122, 95, 0.22);
+}
+.cmp-step-row__badge::after {
+  inset: -8px;
+  background: rgba(224, 122, 95, 0.1);
+}
+.cmp-step-row__num {
+  color: var(--color-pure-white);
+  line-height: 1;
+}
+
+/* Title / Thumb / Desc */
+.cmp-step-row__title {
+  margin: 0;
+  color: var(--color-secondary900);
+}
+.cmp-step-row__thumb {
+  margin: 0;
+  width: 100%;
+  border-radius: var(--radius-16);
+  background: var(--color-secondary50);
+  overflow: hidden;
+}
+.cmp-step-row__thumb img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.cmp-step-row__desc {
+  margin: 0;
+  color: var(--color-secondary600);
+}
+
+/* ============================================================
+ * Visual — 카드형 UI 목업 + Before/After 비교
+ * ============================================================ */
+.cmp-visual-mockup {
+  width: 100%;
+  margin-bottom: var(--spacing-40);
+}
+.cmp-visual-mockup img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.cmp-visual-compare {
+  background: #fdb515;
+  border-radius: var(--radius-24);
+  padding: var(--spacing-40) var(--spacing-80);
+  overflow: hidden;
+}
+.cmp-visual-compare img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: var(--radius-16);
+}
+
+/* ============================================================
+ * Achievement metric (learning 페이지 전용)
+ * ============================================================ */
+.cmp-learning-metric {
+  display: inline-block;
+  color: var(--color-secondary700);
+  margin-right: var(--spacing-08);
+}

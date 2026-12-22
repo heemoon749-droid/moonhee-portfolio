@@ -1,0 +1,356 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>紋-내일배움카드</title>
+  <meta name="description" content="작업 규칙을 설계해 AI와 39개 페이지를 디자인 · 퍼블리싱" />
+  <script>(function(){try{var t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+  <link rel="stylesheet" href="styles/tokens.css" />
+  <link rel="stylesheet" href="styles/typography.css" />
+  <link rel="stylesheet" href="styles/base.css" />
+  <link rel="stylesheet" href="styles/modube.css" />
+  <link rel="stylesheet" href="styles/nebeca.css" />
+  <link rel="stylesheet" href="styles/dark.css" />
+</head>
+<body
+  class="cmp-nebeca"
+  data-layout="project"
+  data-page-sub="AI 작업 규칙 설계와 39개 페이지 제작"
+  data-page-title="내일배움카드"
+  data-prev-href="learning.html"
+  data-prev-label="이전 프로젝트 — 모두의러닝"
+  data-next-href="sub.html"
+  data-next-label="다음 프로젝트 — 비주얼 마케팅">
+
+  <main class="cmp-portfolio">
+
+    <!-- ============================================================
+         1. Hero — modube 스타일 (타이틀 + 히어로 스테이지 + 메타)
+         ============================================================ -->
+    <section class="cmp-project-hero cmp-section-spacing" aria-label="프로젝트 개요">
+
+      <div class="cmp-modube-hero__title-wrap">
+        <div class="cmp-tag-row">
+          <span class="cmp-tag t-sub-bold">B2C</span>
+          <span class="cmp-tag t-sub-bold">AI Workflow</span>
+          <span class="cmp-tag t-sub-bold">UX/UI Design</span>
+        </div>
+        <h1 class="cmp-project-hero__title t-heading-l">내일배움카드</h1>
+        <p class="cmp-project-hero__sub t-body-s">작업 규칙을 설계해 AI와 39개 페이지를 디자인 · 퍼블리싱</p>
+      </div>
+
+      <div class="cmp-modube-hero__stage">
+        <img src="assets/nebeca/hero-nebeca.png" alt="내일배움카드 메인 화면" />
+        <div class="cmp-nebeca-insight t-body-s-bold">
+          메인 디자인과 작업 규칙서를 기준으로 한 AI 워크플로우 설계
+        </div>
+        <div class="cmp-modube-hero__meta">
+          <div class="cmp-modube-hero__meta-right">
+            <p class="t-sub">디자인 · 개발 · 운영 3인 팀</p>
+            <p class="t-sub-bold">Product Design · AI Workflow</p>
+          </div>
+          <div class="cmp-tool-row" aria-label="사용 툴">
+            <span class="cmp-tool" title="Figma"><img src="assets/ico_figma.png" alt="Figma" /></span>
+            <span class="cmp-tool" title="Claude"><img src="assets/ico_claude.png" alt="Claude" /></span>
+            <span class="cmp-tool" title="Gemini"><img src="assets/ico_geminai.png" alt="Gemini" /></span>
+            <span class="cmp-tool" title="VSCode"><img src="assets/ico_vscode.png" alt="VSCode" /></span>
+          </div>
+        </div>
+      </div>
+
+      <div class="cmp-scroll-hint" aria-hidden="true">
+        <svg width="24" height="36" viewBox="0 0 24 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path class="cmp-scroll-hint__path" d="M6 3L12 9L18 3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          <path class="cmp-scroll-hint__path" d="M6 13L12 19L18 13" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          <path class="cmp-scroll-hint__path" d="M6 23L12 29L18 23" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </div>
+
+    </section>
+
+    <!-- ============================================================
+         2. Rulebook — AI 작업물의 규칙과 활동 영역
+         ============================================================ -->
+    <section class="cmp-section cmp-section--white is-reveal" aria-label="Rulebook">
+
+      <header class="cmp-section__header cmp-section__header--center">
+        <span class="cmp-history-eyebrow t-sub-bold">Rulebook</span>
+        <h2 class="cmp-section__title t-heading-m">유지보수를 고려한 AI 작업물의 규칙과 활동 영역 설계</h2>
+      </header>
+
+      <div class="cmp-rulebook">
+        <div class="cmp-rulebook__docs">
+          <p class="cmp-point-line">
+            <span class="cmp-point-line__chip t-caption">Insight</span>
+            <span class="t-body-s-bold">금지 항목이 늘수록 무너지던 결과물, 제약을 늘리는 대신 범위를 지정</span>
+          </p>
+          <img class="cmp-rulebook__doc" src="assets/nebeca/img_rule-md.png" alt="작업 규칙서 md 캡처 — 프로젝트 설계, 허용 토큰과 위계 규칙" />
+        </div>
+
+        <div class="cmp-rulebook__areas">
+          <article class="cmp-rule-card">
+            <header class="cmp-rule-card__head">
+              <h3 class="t-body-m-bold">규칙의 영역</h3>
+              <span class="cmp-rule-card__chip t-caption">직접 정한 것</span>
+            </header>
+            <ul class="cmp-rule-card__list t-body-s">
+              <li>디자인 토큰 (색상/타이포/스페이싱/레디우스 등)</li>
+              <li>네이밍 컨벤션 (필수)</li>
+              <li>컨테이너–CSS 1:1 매핑</li>
+              <li>공통 / 페이지 한정 스타일 분리 기준</li>
+            </ul>
+          </article>
+          <article class="cmp-rule-card">
+            <header class="cmp-rule-card__head">
+              <h3 class="t-body-m-bold">자율의 영역</h3>
+              <span class="cmp-rule-card__chip cmp-rule-card__chip--ai t-caption">AI에게 열어둔 것</span>
+            </header>
+            <ul class="cmp-rule-card__list t-body-s">
+              <li>토큰 기반 추가 CSS 설계</li>
+              <li>페이지 레이아웃과 조합</li>
+              <li>폴더 구조 (참고 제공, 문서화 단계에서 확정)</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- ============================================================
+         3. Logic — 이탈 시점을 고려한 결제 로직
+         ============================================================ -->
+    <section class="cmp-section cmp-section--no-bg is-reveal" aria-label="Logic">
+
+        <header class="cmp-section__header cmp-section__header--center">
+          <span class="cmp-history-eyebrow t-sub-bold">Logic</span>
+          <h2 class="cmp-section__title t-heading-m">이탈 시점을 고려한 결제 로직</h2>
+          <p class="cmp-section__lede t-body-s">
+            자사 사이트와 고용24를 오가는 불연속적인 결제 프로세스의 로직 설계
+          </p>
+        </header>
+
+        <p class="cmp-point-line">
+          <span class="cmp-point-line__chip t-caption">이탈 방지 장치</span>
+          <span class="t-body-s-bold">바로결제 안내 모달 · 결제대기 상태 표시 · 유의사항 안내</span>
+        </p>
+
+        <img src="assets/nebeca/img_pay.png" alt="결제 플로우 화면" style="display:block;width:100%;height:auto;border-radius:var(--radius-16);margin-bottom:var(--spacing-24);" />
+
+        <!-- 1. 사용자 여정 -->
+        <div class="cmp-ux-block">
+          <div class="cmp-ux-block__label">
+            <span class="cmp-tab-points__dot cmp-tab-points__dot--coral"></span>
+            <h3 class="t-body-m-bold">사용자 여정</h3>
+          </div>
+          <div class="cmp-journey-flow">
+            <!-- 강의선택 -->
+            <div class="cmp-journey-flow__step">
+              <span class="cmp-journey-flow__platform cmp-journey-flow__platform--own t-sub-bold">자사</span>
+              <p class="cmp-journey-flow__action t-body-s-bold">강의선택</p>
+            </div>
+            <!-- 안내 가이드 -->
+            <span class="cmp-journey-flow__connector" aria-hidden="true">
+              <span class="cmp-journey-flow__connector-note">바로결제 선택 시<br>안내모달</span>
+            </span>
+            <!-- 장바구니 결제대기 -->
+            <div class="cmp-journey-flow__step">
+              <span class="cmp-journey-flow__platform cmp-journey-flow__platform--own t-sub-bold">자사</span>
+              <p class="cmp-journey-flow__action t-body-s-bold">장바구니</p>
+              <span class="cmp-journey-flow__badge cmp-journey-flow__badge--waiting t-sub">결제대기</span>
+            </div>
+            <!-- 안내 가이드 -->
+            <span class="cmp-journey-flow__connector" aria-hidden="true">
+              <span class="cmp-journey-flow__connector-note">바로결제 선택 시<br>안내모달</span>
+            </span>
+            <!-- 고용24 -->
+            <div class="cmp-journey-flow__step">
+              <span class="cmp-journey-flow__platform cmp-journey-flow__platform--gov t-sub-bold">고용24</span>
+              <p class="cmp-journey-flow__action t-body-s-bold">수강등록</p>
+            </div>
+            <span class="cmp-journey-flow__arrow" aria-hidden="true"></span>
+            <!-- 장바구니 결제가능 -->
+            <div class="cmp-journey-flow__step">
+              <span class="cmp-journey-flow__platform cmp-journey-flow__platform--own t-sub-bold">자사</span>
+              <p class="cmp-journey-flow__action t-body-s-bold">장바구니</p>
+              <span class="cmp-journey-flow__badge cmp-journey-flow__badge--ready t-sub">결제가능</span>
+            </div>
+            <span class="cmp-journey-flow__arrow" aria-hidden="true"></span>
+            <!-- 결제 -->
+            <div class="cmp-journey-flow__step">
+              <span class="cmp-journey-flow__platform cmp-journey-flow__platform--own t-sub-bold">자사</span>
+              <p class="cmp-journey-flow__action t-body-s-bold">결제</p>
+              <span class="cmp-journey-flow__badge cmp-journey-flow__badge--guide t-sub">유의사항 안내</span>
+            </div>
+            <span class="cmp-journey-flow__arrow" aria-hidden="true"></span>
+            <!-- 완료 -->
+            <div class="cmp-journey-flow__step cmp-journey-flow__step--final">
+              <span class="cmp-journey-flow__platform cmp-journey-flow__platform--done t-sub-bold">완료</span>
+              <p class="cmp-journey-flow__action t-body-s-bold">수강</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 2. 결제 로직 플로우 -->
+        <div class="cmp-ux-block">
+          <div class="cmp-ux-block__label">
+            <span class="cmp-tab-points__dot cmp-tab-points__dot--coral"></span>
+            <h3 class="t-body-m-bold">결제 로직 플로우</h3>
+          </div>
+          <p class="cmp-ux-block__note t-body-s">기획 부재 환경에서 직접 설계한 결제 로직, 개발 착수 전 확정한 플로우</p>
+          <div class="cmp-logic-flow">
+            <!-- Step 01 -->
+            <div class="cmp-logic-flow__step cmp-logic-flow__step--waiting">
+              <div class="cmp-logic-flow__head cmp-logic-flow__head--waiting">
+                <span class="cmp-logic-flow__num t-sub-bold">01. 신청</span>
+                <span class="cmp-logic-flow__status cmp-logic-flow__status--waiting t-sub">WAITING_SYNC</span>
+              </div>
+              <div class="cmp-logic-flow__body">
+                <p class="t-sub-bold">UI 인터랙션</p>
+                <p class="t-sub">1. [장바구니버튼 클릭]장바구니 이동 안내 모달<br>2. [결제버튼클릭]고용24 신청 방법 안내 모달</p>
+                <p class="t-sub-bold">시스템 로직</p>
+                <p class="t-sub">강의페이지 [장바구니담기] 버튼 클릭 → 장바구니 데이터 전송</p>
+              </div>
+            </div>
+            <span class="cmp-logic-flow__line" aria-hidden="true"></span>
+            <!-- Step 02 -->
+            <div class="cmp-logic-flow__step cmp-logic-flow__step--waiting">
+              <div class="cmp-logic-flow__head cmp-logic-flow__head--waiting">
+                <span class="cmp-logic-flow__num t-sub-bold">02. 대기</span>
+                <span class="cmp-logic-flow__status cmp-logic-flow__status--waiting t-sub">WAITING_SYNC</span>
+              </div>
+              <div class="cmp-logic-flow__body">
+                <p class="t-sub-bold">UI 인터랙션</p>
+                <p class="t-sub">1. 결제대기 상태 표시<br>2. [결제버튼클릭]고용24 신청 방법 안내 모달</p>
+                <p class="t-sub-bold">시스템 로직</p>
+                <p class="t-sub">시스템이 해당 강의의 결제 권한을 비활성 처리</p>
+              </div>
+            </div>
+            <span class="cmp-logic-flow__line" aria-hidden="true"></span>
+            <!-- Step 03 -->
+            <div class="cmp-logic-flow__step cmp-logic-flow__step--success">
+              <div class="cmp-logic-flow__head cmp-logic-flow__head--success">
+                <span class="cmp-logic-flow__num t-sub-bold">03. 매칭</span>
+                <span class="cmp-logic-flow__status cmp-logic-flow__status--success t-sub">SYNC_SUCCESS</span>
+              </div>
+              <div class="cmp-logic-flow__body">
+                <p class="t-sub-bold">UI 인터랙션</p>
+                <p class="t-sub">1. 데이터 업데이트<br>2. 사용자 화면 변화 없음</p>
+                <p class="t-sub-bold">시스템 로직</p>
+                <p class="t-sub">[Admin]관리자가 고용24 리스트 업로드 → 과정(ncs code) 기반 데이터 매핑</p>
+              </div>
+            </div>
+            <span class="cmp-logic-flow__line" aria-hidden="true"></span>
+            <!-- Step 04 -->
+            <div class="cmp-logic-flow__step cmp-logic-flow__step--success">
+              <div class="cmp-logic-flow__head cmp-logic-flow__head--success">
+                <span class="cmp-logic-flow__num t-sub-bold">04. 활성</span>
+                <span class="cmp-logic-flow__status cmp-logic-flow__status--success t-sub">SYNC_SUCCESS</span>
+              </div>
+              <div class="cmp-logic-flow__body">
+                <p class="t-sub-bold">UI 인터랙션</p>
+                <p class="t-sub">1. 결제가능 상태 표시</p>
+                <p class="t-sub-bold">시스템 로직</p>
+                <p class="t-sub">1. [Trigger]페이지 새로고침 또는 장바구니 재진입 시 상태값 호출<br>2. 결제 권한을 활성 처리</p>
+              </div>
+            </div>
+            <span class="cmp-logic-flow__line" aria-hidden="true"></span>
+            <!-- Step 05 -->
+            <div class="cmp-logic-flow__step cmp-logic-flow__step--enrolled">
+              <div class="cmp-logic-flow__head cmp-logic-flow__head--enrolled">
+                <span class="cmp-logic-flow__num t-sub-bold">05. 완료</span>
+                <span class="cmp-logic-flow__status cmp-logic-flow__status--enrolled t-sub">ENROLLED</span>
+              </div>
+              <div class="cmp-logic-flow__body">
+                <p class="t-sub-bold">UI 인터랙션</p>
+                <p class="t-sub">1. 나의 강의실 학습 컨텐츠 생성<br>2. 마이페이지 수강신청내역 생성</p>
+                <p class="t-sub-bold">시스템 로직</p>
+                <p class="t-sub">PG사 결제 승인 완료 → DB 상태 전이</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+    </section>
+
+    <!-- ============================================================
+         4. Review in Design — 플로우 단위 검수와 컴포넌트 선정
+         ============================================================ -->
+    <section class="cmp-section cmp-section--white is-reveal" aria-label="Review in Design">
+
+      <header class="cmp-section__header cmp-section__header--center">
+        <span class="cmp-history-eyebrow t-sub-bold">Review in Design</span>
+        <h2 class="cmp-section__title t-heading-m">플로우 단위 디자인 검수와 컴포넌트 선정</h2>
+      </header>
+
+      <ol class="cmp-review-loop">
+        <li class="cmp-review-loop__step"><span class="cmp-review-loop__who t-caption">직접</span><span class="t-sub-bold">메인 디자인 · 토큰 정의</span></li>
+        <li class="cmp-review-loop__step"><span class="cmp-review-loop__who cmp-review-loop__who--ai t-caption">AI</span><span class="t-sub-bold">토큰 기반 페이지 제작</span></li>
+        <li class="cmp-review-loop__step"><span class="cmp-review-loop__who t-caption">직접</span><span class="t-sub-bold">플로우 단위 디자인 검수 · 컴포넌트 선정</span></li>
+        <li class="cmp-review-loop__step"><span class="cmp-review-loop__who cmp-review-loop__who--ai t-caption">AI</span><span class="t-sub-bold">수정 사항 코드 반영</span></li>
+      </ol>
+
+      <div class="cmp-target-mockup">
+            <img class="cmp-target-mockup__frame" src="assets/nebeca/bg_tablet.png" alt="" aria-hidden="true" />
+            <div class="cmp-target-mockup__screen" tabindex="0" aria-label="내일배움카드 서비스 화면 스크롤 영역">
+              <img src="assets/nebeca/img_page-main.gif" alt="내일배움카드 메인 페이지" />
+            </div>
+          </div>
+
+    </section>
+
+    <div class="cmp-bnr-full" aria-hidden="true">
+      <img src="assets/nebeca/img_bnr-final.jpg" alt="" />
+    </div>
+
+    <!-- ============================================================
+         5. Code & Documentation — 핸드오프 가이드
+         ============================================================ -->
+    <section class="cmp-section cmp-section--no-bg is-reveal" aria-label="Code &amp; Documentation">
+
+      <header class="cmp-section__header cmp-section__header--center">
+        <span class="cmp-history-eyebrow t-sub-bold">Code &amp; Documentation</span>
+        <h2 class="cmp-section__title t-heading-m">AI 코드 분석 기반의 핸드오프 가이드</h2>
+        <p class="cmp-section__lede t-body-s">문서화한 퍼블리싱 가이드와 이 단계에서 확정한 폴더 구조의 핸드오프</p>
+      </header>
+
+      <div class="cmp-guide-docs">
+        <img src="assets/nebeca/img_guide-doc01.png" alt="퍼블리싱 가이드 — 작업 규칙과 주의사항" />
+        <img src="assets/nebeca/img_guide-doc02.png" alt="퍼블리싱 가이드 — 폴더 구조와 파일 목록" />
+      </div>
+
+    </section>
+
+    <!-- ============================================================
+         6. Achievement
+         ============================================================ -->
+    <section class="cmp-achievement cmp-section cmp-section--white cmp-section--no-mb is-reveal" aria-label="Achievement">
+      <header class="cmp-achievement__header">
+        <span class="cmp-history-eyebrow t-sub-bold">Achievement</span>
+        <span class="cmp-achievement__rule" aria-hidden="true"></span>
+      </header>
+
+      <div class="cmp-achievement__metrics">
+        <article>
+          <h3 class="t-body-m-bold"><span class="cmp-achievement__eyebrow t-caption">Insight</span> 제약보다 범위를 주는 AI 활용</h3>
+          <p class="t-body-s">금지 항목이 늘수록 무너지던 결과물, 토큰과 작업 범위를 제공하는 방식으로 전환해 확보한 완성도</p>
+        </article>
+        <article>
+          <h3 class="t-body-m-bold">유지보수를 위한 규칙서와 가이드</h3>
+          <p class="t-body-s">AI 작업의 규칙과 범위를 정한 작업 규칙서, 완성된 코드를 분석해 정리한 핸드오프 가이드</p>
+        </article>
+        <article>
+          <h3 class="t-body-m-bold"><strong class="cmp-nebeca-metric">25%</strong> 제작공수 단축</h3>
+          <p class="t-body-s">작업 규칙서와 디자인 토큰 기반의 AI 워크플로우로 39개 페이지 제작, 수동 작업 대비 25%의 공수 단축</p>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="scripts/layout.js" defer></script>
+  <script src="scripts/water-ripple.js" defer></script>
+  <script src="scripts/nebeca.js" defer></script>
+  <script src="scripts/reveal.js" defer></script>
+</body>
+</html>

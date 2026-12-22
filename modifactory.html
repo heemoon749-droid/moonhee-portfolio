@@ -1,0 +1,308 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>紋-모디팩토리</title>
+  <meta name="description" content="에디터 패널부터 랜딩까지 다시 설계한 AI PCB SaaS 리뉴얼" />
+  <script>(function(){try{var t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+  <link rel="stylesheet" href="styles/tokens.css" />
+  <link rel="stylesheet" href="styles/typography.css" />
+  <link rel="stylesheet" href="styles/base.css" />
+  <link rel="stylesheet" href="styles/modube.css" />
+  <link rel="stylesheet" href="styles/modifactory.css" />
+  <link rel="stylesheet" href="styles/dark.css" />
+</head>
+<body
+  class="cmp-modifactory"
+  data-layout="project"
+  data-page-sub="AI PCB 설계 플랫폼"
+  data-page-title="모디팩토리"
+  data-next-href="modube.html"
+  data-next-label="다음 프로젝트 — 모두비 솔루션">
+
+  <main class="cmp-portfolio">
+
+    <!-- ============================================================
+         1. Hero
+         ============================================================ -->
+    <section class="cmp-project-hero cmp-section-spacing" aria-label="프로젝트 개요">
+
+      <div class="cmp-modube-hero__title-wrap">
+        <div class="cmp-tag-row">
+          <span class="cmp-tag t-sub-bold">B2C</span>
+          <span class="cmp-tag t-sub-bold">UX 플로우설계</span>
+          <span class="cmp-tag t-sub-bold">SaaS</span>
+          <span class="cmp-tag t-sub-bold">UX/UI Design</span>
+          <span class="cmp-tag t-sub-bold">Renewal</span>
+        </div>
+        <h1 class="cmp-project-hero__title t-heading-l">MODI Factory</h1>
+        <p class="cmp-project-hero__sub t-body-s">에디터 패널부터 랜딩까지 다시 설계한 AI PCB SaaS 리뉴얼</p>
+      </div>
+
+      <div class="cmp-modube-hero__stage">
+        <img src="assets/modifactory/img_hero.png" alt="모디팩토리 에디터와 랜딩 화면" />
+        <div class="cmp-mf-note cmp-mf-note--landing t-sub-bold">수치 중심 시장에서 직관적 경험으로<br>재설정한 랜딩 포지셔닝</div>
+        <div class="cmp-mf-note cmp-mf-note--editor t-sub-bold">선택한 객체의 종류로 통일한 패널 트리거 기준</div>
+        <div class="cmp-modube-hero__meta">
+          <div class="cmp-modube-hero__meta-right">
+            <p class="t-sub">기획1, 디자인1, 개발2 4인 작업</p>
+            <p class="t-sub-bold">Product Design<br>&amp; Publishing Assist</p>
+          </div>
+          <div class="cmp-tool-row" aria-label="사용 툴">
+            <span class="cmp-tool" title="Figma"><img src="assets/ico_figma.png" alt="Figma" /></span>
+            <span class="cmp-tool" title="Framer"><img src="assets/ico_framer.png" alt="Framer" /></span>
+            <span class="cmp-tool" title="HeroUI"><img src="assets/ico_heroui.png" alt="HeroUI" /></span>
+            <span class="cmp-tool" title="VSCode"><img src="assets/ico_vscode.png" alt="VSCode" /></span>
+            <span class="cmp-tool" title="Claude"><img src="assets/ico_claude.png" alt="Claude" /></span>
+          </div>
+        </div>
+      </div>
+
+      <div class="cmp-scroll-hint" aria-hidden="true">
+        <svg width="24" height="36" viewBox="0 0 24 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path class="cmp-scroll-hint__path" d="M6 3L12 9L18 3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          <path class="cmp-scroll-hint__path" d="M6 13L12 19L18 13" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          <path class="cmp-scroll-hint__path" d="M6 23L12 29L18 23" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </div>
+
+    </section>
+
+    <!-- ============================================================
+         Part 1 · Editor
+         ============================================================ -->
+    <div class="cmp-part-marker is-reveal">
+      <p class="cmp-part-marker__title"><span class="t-sub-bold">Part 1</span><strong class="t-heading-m">Editor</strong></p>
+      <span class="cmp-part-marker__rule" aria-hidden="true"></span>
+      <p class="cmp-part-marker__flow t-sub">진단 - 해결 - 디자인명세</p>
+    </div>
+
+    <!-- ============================================================
+         2. Problem
+         ============================================================ -->
+    <section class="cmp-section cmp-section--no-bg is-reveal" aria-label="Problem">
+
+      <header class="cmp-section__header cmp-section__header--center">
+        <span class="cmp-history-eyebrow t-sub-bold">Problem</span>
+        <h2 class="cmp-section__title t-heading-m">사용성과 유지보수를 함께 막던 패널 구조</h2>
+        <p class="cmp-section__lede t-body-s">기존 에디터 패널을 진단해 문제를 네 가지로 좁힘.</p>
+      </header>
+
+      <ol class="cmp-mf-problems">
+        <li class="cmp-mf-problem">
+          <h3 class="t-body-m-bold"><span class="cmp-mf-problem__no">01</span>겹쳐진 속성과 AI패널</h3>
+          <p class="t-body-s">Properties 패널 위에 AI 패널이 놓여 절반 이상이 가려져, 한 눈에 보여지는 정보량이 적음.</p>
+        </li>
+        <li class="cmp-mf-problem">
+          <h3 class="t-body-m-bold"><span class="cmp-mf-problem__no">02</span>순서 종속성 패널</h3>
+          <p class="t-body-s">패널 트리거조건이 특정행동 직후에만 열려, 발견성이 저하됨.</p>
+        </li>
+        <li class="cmp-mf-problem">
+          <h3 class="t-body-m-bold"><span class="cmp-mf-problem__no">03</span>패널 사이즈 조절불가</h3>
+          <p class="t-body-s">Properties 패널 하나가 에디터페이지의 대부분을 관장하지만 사이즈가 고정되어 원하는 기능을 찾기 어려움.</p>
+        </li>
+        <li class="cmp-mf-problem">
+          <h3 class="t-body-m-bold"><span class="cmp-mf-problem__no">04</span>유지보수 어려움</h3>
+          <p class="t-body-s">패널이 배경과 컨텐츠가 따로 배치되고 섹션마다 구조가 달라, 하나를 고치면 여러 곳을 수정해야 함.</p>
+        </li>
+      </ol>
+
+    </section>
+
+    <!-- ============================================================
+         3. Solution — 패널 구조
+         ============================================================ -->
+    <section class="cmp-section cmp-section--white is-reveal" aria-label="Solution">
+
+      <header class="cmp-section__header">
+        <span class="cmp-history-eyebrow t-sub-bold">Solution</span>
+        <h2 class="cmp-section__title t-heading-m">태스크 플로우를 단축하고 유지보수성을 높인 패널 구조</h2>
+        <p class="cmp-section__lede t-body-s">대부분의 PCB 툴과 다르게 패널 폭이 고정된 구조에 맞춰 네 가지 방법으로 해결.</p>
+      </header>
+
+      <figure class="cmp-mf-figure cmp-mf-figure--overview">
+        <img src="assets/modifactory/img_solution-overview.png" alt="리뉴얼한 에디터 화면 — 좌우 패널 구성" />
+      </figure>
+
+      <!-- Solution 01 -->
+      <article class="cmp-mf-solution">
+        <header class="cmp-mf-solution__head">
+          <span class="cmp-mf-solution__label t-sub-bold">Solution 01 · Panel States</span>
+          <h3 class="t-heading-m">패널의 트리거 기준 통일</h3>
+          <p class="t-body-s">작업 단계에서 선택한 객체의 종류로 패널 트리거 기준 통일. 작업 순서를 기억하지 않아도 객체를 고르면 패널에 다시 접근할 수 있고, 같은 객체의 내용은 한 패널에 모임.</p>
+        </header>
+        <figure class="cmp-mf-figure">
+          <img src="assets/modifactory/img_panel-states.png" alt="기존 패널(Before)과 선택한 객체별로 열리는 개선 패널" />
+        </figure>
+      </article>
+
+      <!-- Solution 02 · 03 -->
+      <div class="cmp-mf-solution-pair">
+        <article class="cmp-mf-solution">
+          <header class="cmp-mf-solution__head">
+            <span class="cmp-mf-solution__label t-sub-bold">Solution 02 · Layout</span>
+            <h3 class="t-heading-m">보는 패널은 좁게, 쓰는 패널은 넓게</h3>
+            <p class="t-body-s">폭을 조절할 수 없는 대신, 패널의 역할에 맞춰 폭을 다르게 배분. 정보를 보는 패널은 좁게, 조작이 필요한 Properties 패널은 넓게.</p>
+          </header>
+          <figure class="cmp-mf-figure">
+            <img src="assets/modifactory/img_layout-widths.png" alt="정보 패널 240px, Properties 패널 300px" />
+          </figure>
+        </article>
+        <article class="cmp-mf-solution">
+          <header class="cmp-mf-solution__head">
+            <span class="cmp-mf-solution__label t-sub-bold">Solution 03 · Segment Tab</span>
+            <h3 class="t-body-m-bold">세그먼트 컨트롤로 인지 과부하 감소</h3>
+            <p class="t-body-s">겹쳐 있던 속성패널과 AI 패널을 세그먼트 컨트롤로 분리해 한 화면의 인지 과부하 감소.</p>
+          </header>
+          <figure class="cmp-mf-figure">
+            <img src="assets/modifactory/img_segment-tab.png" alt="세그먼트 컨트롤로 분리한 속성 · AI 패널" />
+          </figure>
+        </article>
+      </div>
+
+      <!-- Solution 04 -->
+      <article class="cmp-mf-solution">
+        <header class="cmp-mf-solution__head">
+          <span class="cmp-mf-solution__label t-sub-bold">Solution 04 · Structure</span>
+          <h3 class="t-body-m-bold">구조를 통합하여 패널의 기준값을 통일</h3>
+          <p class="t-body-s">기존패널은 배경을 따로 깔고 그 위에 추가하는 방식. 패널의 섹션마다 수치가 달라 유지보수 효용성이 떨어짐. 패널들의 디자인 구조를 통합하여 구조마다 수치값을 동일하여 부여.</p>
+        </header>
+        <div class="cmp-mf-structure">
+          <img src="assets/modifactory/img_structure-tree.png" alt="패널 레이어 구조" />
+          <img src="assets/modifactory/img_structure-rule.png" alt="Layout 패딩 공통 규칙" />
+        </div>
+      </article>
+
+    </section>
+
+    <!-- ============================================================
+         4. Design to Code
+         ============================================================ -->
+    <section class="cmp-section cmp-section--no-bg is-reveal" aria-label="Design to Code">
+
+      <header class="cmp-section__header cmp-section__header--center">
+        <span class="cmp-history-eyebrow t-sub-bold">Design to Code</span>
+        <h2 class="cmp-section__title t-heading-m">디자인명세서와 정적 코드로 전달한 구현</h2>
+        <p class="cmp-section__lede t-body-s">HeroUI 라이브러리 안에서 구현할 수 있는 구조로 설계하고 명세서와 정적 코드로 전달.</p>
+      </header>
+
+      <div class="cmp-mf-spec">
+        <figure class="cmp-mf-spec__list">
+          <img src="assets/modifactory/img_spec-list.png" alt="프로젝트 목록 화면" />
+        </figure>
+        <div class="cmp-mf-spec__body">
+          <div class="cmp-mf-spec__point">
+            <h3 class="t-body-m-bold"><span class="cmp-point-line__chip t-caption">Point</span>케밥메뉴를 클릭 영역의 형제로 분리</h3>
+            <p class="t-body-s">행/펼침 토글/케밥메뉴가 모두 다른 동작을 보여야 했는데 케밥메뉴가 listbox 안에서 행의 동작과 함께 실행됨. 클릭 영역을 내부 버튼으로 따로 두고 케밥메뉴를 그 형제로 배치해, 이벤트 전파를 막는 코드 없이 단독으로 눌리게 함.</p>
+          </div>
+          <img class="cmp-mf-spec__docs" src="assets/modifactory/img_spec-docs.png" alt="디자인 명세서와 직접 작성한 컴포넌트 정적 코드" />
+        </div>
+      </div>
+
+      <div class="cmp-mf-delivery">
+        <article class="cmp-mf-delivery__card">
+          <h3 class="t-body-m-bold">디자인 명세서</h3>
+          <p class="t-body-s">화면별 규칙과 상태를 문서로 정리해, 구현 중 해석의 차이가 생기지 않도록 전달. 변경점을 한번에 정리하고 로그를 남겨 프로젝트 진행 관리.</p>
+        </article>
+        <article class="cmp-mf-delivery__card">
+          <h3 class="t-body-m-bold">컴포넌트 관리 및 코드화</h3>
+          <p class="t-body-s">컴포넌트를 직접 코드화하고, 라이브러리 및 기존 컴포넌트 연결점을 관리하여 개발 비용을 줄임.</p>
+        </article>
+      </div>
+
+    </section>
+
+    <!-- ============================================================
+         Part 2 · Landing
+         ============================================================ -->
+    <div class="cmp-part-marker is-reveal">
+      <p class="cmp-part-marker__title"><span class="t-sub-bold">Part 2</span><strong class="t-heading-m">Landing</strong></p>
+      <span class="cmp-part-marker__rule" aria-hidden="true"></span>
+      <p class="cmp-part-marker__flow t-sub">브랜드 조사 - 리뉴얼 방향설정</p>
+    </div>
+
+    <!-- ============================================================
+         5. Landing page
+         ============================================================ -->
+    <section class="cmp-section cmp-section--white is-reveal" aria-label="Landing page">
+
+      <header class="cmp-section__header cmp-section__header--center">
+        <span class="cmp-history-eyebrow t-sub-bold">Landing page</span>
+        <h2 class="cmp-section__title t-heading-m">브랜드 포지셔닝을 재설정하여 랜딩페이지 리뉴얼</h2>
+      </header>
+
+      <div class="cmp-mf-landing">
+        <img class="cmp-mf-landing__frame" src="assets/modifactory/img_landing-notebook.png" alt="" aria-hidden="true" />
+        <div class="cmp-mf-landing__scroll" tabindex="0" aria-label="리뉴얼한 랜딩페이지 미리보기 스크롤 영역">
+          <img src="assets/modifactory/img_landing-page.png" alt="리뉴얼한 모디팩토리 랜딩페이지 전체 화면" />
+        </div>
+      </div>
+
+      <ol class="cmp-mf-research">
+        <li class="cmp-mf-research__col">
+          <span class="cmp-mf-research__label t-caption">조사 01 · 포지셔닝</span>
+          <img src="assets/modifactory/img_research01.png" alt="경쟁사 포지셔닝 맵" />
+          <p class="t-body-s">가벼운 대중 도구와 전문 고급 도구로 양극화된 시장, 전문 · 수치 중심 포지셔닝에 몰린 경쟁사. 수치 기반의 기술 신뢰도에 직관적 사용자 경험을 결합한 우상단 기회 영역 선점.</p>
+        </li>
+        <li class="cmp-mf-research__col">
+          <span class="cmp-mf-research__label t-caption">조사 02 · 벤치마크</span>
+          <img src="assets/modifactory/img_research02.png" alt="경쟁사 벤치마크와 공통 패턴" />
+          <p class="t-body-s">히어로 직후의 신뢰 요소 등 경쟁사 공통 패턴 확인. 수치를 평가할 기준이 없는 예비 엔지니어를 위해 스펙 수치를 사용자의 문장으로 바꾸는 화법 도출.</p>
+        </li>
+        <li class="cmp-mf-research__col">
+          <span class="cmp-mf-research__label t-caption">조사 03 · 키워드와 무드</span>
+          <img src="assets/modifactory/img_research03.png" alt="키워드와 무드 — Neutral &amp; Signal" />
+          <p class="t-body-s">경쟁 6개 브랜드 모두 채도 높은 블루 · 네온을 화면 전체에 사용. 금속을 닮은 그레이를 바탕으로, 블루를 신호에만 쓰는 Neutral &amp; Signal 제안.</p>
+        </li>
+      </ol>
+
+      <ul class="cmp-mf-results">
+        <li class="cmp-mf-results__card">
+          <h3 class="t-body-m-bold"><span class="cmp-point-line__chip t-caption">결과</span>히어로 모션 영상</h3>
+          <p class="t-body-s">첫 3초에 제품을 알 수 있도록, 모션영상으로 제품을 먼저 체감하게 함.</p>
+        </li>
+        <li class="cmp-mf-results__card">
+          <h3 class="t-body-m-bold"><span class="cmp-point-line__chip t-caption">결과</span>신뢰 요소 상단 배치</h3>
+          <p class="t-body-s">하단에 묻혀 있던 신뢰 근거를 히어로 직후로 올려, 공신력을 확보.</p>
+        </li>
+        <li class="cmp-mf-results__card">
+          <h3 class="t-body-m-bold"><span class="cmp-point-line__chip t-caption">결과</span>컬러 규칙을 담은 디자인 시스템</h3>
+          <p class="t-body-s">그레이를 바탕으로, 블루는 액션과 중요한 정보에만 쓰는 규칙을 디자인 시스템에 담아 랜딩에 적용.</p>
+        </li>
+      </ul>
+
+    </section>
+
+    <!-- ============================================================
+         6. Achievement
+         ============================================================ -->
+    <section class="cmp-achievement cmp-section cmp-section--white cmp-section--no-mb is-reveal" aria-label="Achievement">
+      <header class="cmp-achievement__header">
+        <span class="cmp-history-eyebrow t-sub-bold">Achievement</span>
+        <span class="cmp-achievement__rule" aria-hidden="true"></span>
+      </header>
+
+      <div class="cmp-achievement__metrics">
+        <article>
+          <h3 class="t-body-m-bold">출시 후 첫 전시회에서 <strong class="cmp-mf-metric">신규 가입 약 600명</strong></h3>
+          <p class="t-body-s">랜딩 리뉴얼 직후 참가한 첫 전시회에서 약 600명이 가입하고, 약 150건의 리드 수집.</p>
+        </article>
+        <article>
+          <h3 class="t-body-m-bold">객체 기준으로 통일한 패널 구조</h3>
+          <p class="t-body-s">기능마다 달랐던 패널의 열림 조건을 선택한 객체의 종류 하나로 통일하고, 겹쳐 있던 속성과 AI를 탭으로 분리.</p>
+        </article>
+        <article>
+          <h3 class="t-body-m-bold">명세서와 정적 코드로 전달한 구현</h3>
+          <p class="t-body-s">HeroUI 안에서 구현 가능한 구조로 설계, 직접 코드화한 컴포넌트와 디자인 명세서 전달</p>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="scripts/layout.js" defer></script>
+  <script src="scripts/water-ripple.js" defer></script>
+  <script src="scripts/reveal.js" defer></script>
+</body>
+</html>

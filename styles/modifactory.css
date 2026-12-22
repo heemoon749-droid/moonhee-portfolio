@@ -1,0 +1,226 @@
+/* ============================================================
+ * modifactory.css — 모디팩토리 (AI PCB 에디터 SaaS) 페이지 한정 스타일
+ * 공통 컴포넌트는 base.css / modube.css 사용
+ * ============================================================ */
+
+.cmp-modifactory {
+  --color-modifactory: #1b5fc9;
+  --color-modifactory-stage: #314e7c;
+}
+
+/* ---------- Hero ---------- */
+.cmp-modifactory .cmp-modube-hero__stage::before {
+  background: var(--color-modifactory-stage);
+}
+.cmp-mf-note {
+  position: absolute;
+  z-index: 2;
+  max-width: 280px;
+  padding: var(--spacing-16) var(--spacing-24);
+  border: var(--bd-02) solid var(--color-pure-white);
+  border-radius: var(--radius-16);
+  background: rgba(255, 255, 255, 0.7);
+  box-shadow: 20px 20px 20px rgba(27, 95, 201, 0.08);
+  color: var(--color-secondary900);
+}
+.cmp-mf-note--landing { right: 2%; top: 28%; }
+.cmp-mf-note--editor  { left: 4%; bottom: 20%; max-width: none; }
+
+/* ---------- Part marker ---------- */
+.cmp-part-marker {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-24);
+  max-width: var(--sz-1280);
+  margin: 0 auto var(--spacing-40);
+  padding-inline: var(--layout-padding-pc);
+  color: var(--color-secondary900);
+}
+.cmp-part-marker__title {
+  display: flex;
+  align-items: baseline;
+  gap: var(--spacing-16);
+  margin: 0;
+}
+.cmp-part-marker__title span { color: var(--color-primary500); }
+.cmp-part-marker__rule {
+  flex: 1;
+  height: var(--bd-01);
+  background: var(--color-secondary200);
+}
+.cmp-part-marker__flow { margin: 0; color: var(--color-secondary600); }
+
+/* ---------- Problem ---------- */
+.cmp-mf-problems {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--spacing-24);
+  list-style: none;
+  margin-block: 0;
+}
+.cmp-mf-problem {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-12);
+  padding: var(--spacing-24);
+  border-radius: var(--radius-16);
+  background: var(--color-pure-white);
+  box-shadow: var(--shadow-gray);
+  color: var(--color-secondary700);
+}
+.cmp-mf-problem h3 { margin: 0; color: var(--color-secondary900); }
+.cmp-mf-problem p  { margin: 0; }
+.cmp-mf-problem__no { margin-right: var(--spacing-08); color: var(--color-primary500); }
+
+/* ---------- Solution ---------- */
+.cmp-mf-figure { margin-block: 0; }
+.cmp-mf-figure img { display: block; width: 100%; height: auto; }
+.cmp-mf-figure--overview { margin-bottom: var(--spacing-80); }
+.cmp-mf-figure--overview img { max-width: 960px; margin-inline: auto; }
+
+.cmp-mf-solution { margin-bottom: var(--spacing-80); }
+.cmp-mf-solution:last-child { margin-bottom: 0; }
+.cmp-mf-solution__head {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-08);
+  max-width: 800px;
+  margin-bottom: var(--spacing-40);
+  color: var(--color-secondary700);
+}
+.cmp-mf-solution__head h3 { margin: 0; color: var(--color-secondary900); }
+.cmp-mf-solution__head p  { margin: 0; }
+.cmp-mf-solution__label { color: var(--color-primary500); }
+
+.cmp-mf-solution-pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--spacing-80);
+  margin-bottom: var(--spacing-80);
+}
+.cmp-mf-solution-pair .cmp-mf-solution { margin-bottom: 0; }
+.cmp-mf-structure {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--spacing-40);
+  padding: var(--spacing-24);
+  border-radius: var(--radius-16);
+  background: var(--color-white);
+}
+.cmp-mf-structure img { display: block; width: 100%; height: auto; }
+
+/* ---------- Design to Code ---------- */
+.cmp-mf-spec {
+  display: grid;
+  grid-template-columns: 269fr 870fr;
+  gap: var(--spacing-40);
+  padding-block: var(--spacing-24);
+  border-radius: var(--radius-24);
+  background: var(--color-pure-white);
+  box-shadow: var(--shadow-gray);
+  margin-bottom: var(--spacing-24);
+}
+.cmp-section > .cmp-mf-spec { max-width: calc(var(--sz-1280) - var(--layout-padding-pc) * 2); padding-inline: var(--spacing-24); }
+.cmp-mf-spec__list { margin: 0; }
+.cmp-mf-spec img { display: block; width: 100%; height: auto; border-radius: var(--radius-08); }
+.cmp-mf-spec__body { display: flex; flex-direction: column; gap: var(--spacing-24); }
+.cmp-mf-spec__point {
+  padding: var(--spacing-24);
+  border-radius: var(--radius-16);
+  background: var(--color-primary100);
+  color: var(--color-secondary700);
+}
+.cmp-mf-spec__point h3 { display: flex; align-items: center; gap: var(--spacing-12); margin: 0 0 var(--spacing-08); color: var(--color-secondary900); }
+.cmp-mf-spec__point p  { margin: 0; }
+.cmp-mf-delivery {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--spacing-24);
+}
+.cmp-mf-delivery__card {
+  padding: var(--spacing-24);
+  border-radius: var(--radius-16);
+  background: var(--color-pure-white);
+  box-shadow: var(--shadow-gray);
+  color: var(--color-secondary700);
+}
+.cmp-mf-delivery__card h3 { margin: 0 0 var(--spacing-08); color: var(--color-secondary900); }
+.cmp-mf-delivery__card p  { margin: 0; }
+
+/* ---------- Landing ---------- */
+.cmp-mf-landing {
+  position: relative;
+  max-width: 921px;
+  margin-bottom: var(--spacing-80);
+}
+.cmp-mf-landing__frame {
+  position: relative;
+  z-index: 2;
+  display: block;
+  width: 100%;
+  height: auto;
+  pointer-events: none;
+  user-select: none;
+}
+/* 노트북 화면 영역 — img_landing-notebook.png(921×546)의 투명 영역 x148–792, y45–463 */
+.cmp-mf-landing__scroll {
+  position: absolute;
+  z-index: 1;
+  top: 8.1%;
+  left: 15.9%;
+  right: 13.8%;
+  bottom: 15%;
+  overflow-x: hidden;
+  overflow-y: auto;
+  background: var(--color-pure-white);
+  scrollbar-width: thin;
+  scrollbar-color: rgba(27, 95, 201, 0.3) transparent;
+}
+.cmp-mf-landing__scroll::-webkit-scrollbar { width: 6px; }
+.cmp-mf-landing__scroll::-webkit-scrollbar-thumb { background: rgba(27, 95, 201, 0.3); border-radius: 3px; }
+.cmp-mf-landing__scroll img { display: block; width: 100%; height: auto; }
+
+.cmp-mf-research,
+.cmp-mf-results {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--spacing-24);
+  list-style: none;
+  margin-block: 0;
+}
+.cmp-mf-research { margin-bottom: var(--spacing-24); }
+.cmp-mf-research__col,
+.cmp-mf-results__card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-16);
+  padding: var(--spacing-16);
+  border-radius: var(--radius-16);
+  background: var(--color-white);
+  color: var(--color-secondary700);
+}
+.cmp-mf-research__label { color: var(--color-primary500); }
+.cmp-mf-research__col img { display: block; width: 100%; height: auto; border-radius: var(--radius-08); }
+.cmp-mf-research__col p,
+.cmp-mf-results__card p { margin: 0; }
+.cmp-mf-results__card { gap: var(--spacing-08); }
+.cmp-mf-results__card h3 { display: flex; align-items: center; gap: var(--spacing-12); margin: 0; color: var(--color-secondary900); }
+
+.cmp-mf-metric { color: var(--color-primary500); }
+
+/* ---------- Responsive ---------- */
+@media (max-width: 1023px) {
+  .cmp-mf-note { position: static; max-width: none; margin-top: var(--spacing-12); }
+  .cmp-part-marker { padding-inline: var(--layout-padding-table); flex-wrap: wrap; }
+  .cmp-mf-problems { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .cmp-mf-solution-pair,
+  .cmp-mf-structure,
+  .cmp-mf-spec,
+  .cmp-mf-delivery,
+  .cmp-mf-research,
+  .cmp-mf-results { grid-template-columns: 1fr; }
+  .cmp-mf-solution-pair { gap: var(--spacing-40); }
+}
+@media (max-width: 599px) {
+  .cmp-mf-problems { grid-template-columns: 1fr; }
+}

@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>紋 [무늬 문] — Portfolio</title>
+  <meta name="description" content="논리와 결을 만드는 UX/UI & Branding 디자이너 문희 포트폴리오" />
+  <script>(function(){try{var t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+  <link rel="stylesheet" href="styles/tokens.css" />
+  <link rel="stylesheet" href="styles/typography.css" />
+  <link rel="stylesheet" href="styles/base.css" />
+  <link rel="stylesheet" href="styles/main.css" />
+  <link rel="stylesheet" href="styles/dark.css" />
+</head>
+<body data-layout="cover">
+
+  <!-- ============================================================
+       Header
+       ============================================================ -->
+  <header class="cmp-header">
+    <div class="cmp-header__inner">
+      <a href="./" class="cmp-header__logo t-body-s-bold" aria-label="홈으로">
+        moonhee portfolio
+      </a>
+    </div>
+    <button class="cmp-theme-toggle" type="button" aria-label="다크 모드 전환" data-theme-toggle>
+      <svg class="cmp-theme-toggle__moon" viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+      </svg>
+      <svg class="cmp-theme-toggle__sun" viewBox="0 0 24 24" aria-hidden="true">
+        <circle cx="12" cy="12" r="4"/>
+        <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/>
+      </svg>
+    </button>
+  </header>
+
+  <main>
+
+    <!-- ============================================================
+         Section Rail — 좌측 고정 섹션 인디케이터
+         ============================================================ -->
+    <aside class="cmp-section-rail" aria-label="섹션 네비게이션">
+      <button class="cmp-section-rail__item is-active" data-rail-target="hero" aria-label="히어로로 이동">
+        <span class="cmp-section-rail__dot" aria-hidden="true"></span>
+        <span class="cmp-section-rail__label t-sub-bold">紋</span>
+      </button>
+      <button class="cmp-section-rail__item" data-rail-target="works" aria-label="프로젝트로 이동">
+        <span class="cmp-section-rail__dot" aria-hidden="true"></span>
+        <span class="cmp-section-rail__label t-sub-bold">project</span>
+      </button>
+    </aside>
+
+    <!-- ============================================================
+         Hero — 물 파동 Canvas + 중앙 이미지 + Intro
+         ============================================================ -->
+    <section class="cmp-hero" id="hero" aria-label="히어로 비주얼">
+      <canvas class="cmp-hero__canvas" aria-hidden="true"></canvas>
+      <div class="cmp-hero__stage">
+        <img
+          class="cmp-hero__image"
+          src="assets/hero-asset00.png"
+          data-src-dark="assets/hero-asset00-dark.png"
+          alt=""
+          aria-hidden="true"
+        />
+      </div>
+
+      <div class="cmp-intro is-reveal" id="intro" aria-label="소개">
+        <h1 class="cmp-intro__name t-heading-m">
+          紋 [무늬 문] <span class="cmp-intro__name-tagline">AI를 활용해, 논리와 결을 만드는 디자이너</span>
+        </h1>
+        <p class="cmp-intro__role t-body-s">
+          UI/UX &amp; Branding Designer (에이전시&amp;인하우스) SaaS, LMS Platform, Design System, Branding
+        </p>
+        <div class="cmp-intro__tag-row">
+          <span class="cmp-intro__tag t-sub-bold">figma</span>
+          <span class="cmp-intro__tag t-sub-bold">adobe</span>
+          <span class="cmp-intro__tag t-sub-bold">HTML</span>
+          <span class="cmp-intro__tag t-sub-bold">CSS</span>
+          <span class="cmp-intro__tag t-sub-bold">JS</span>
+          <span class="cmp-intro__tag t-sub-bold">AI agent</span>
+          <span class="cmp-intro__tag t-sub-bold">claude code</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         Gallery — 가로 스크롤 프로젝트 카드
+         ============================================================ -->
+    <section class="cmp-gallery cmp-section-spacing" id="works" aria-label="프로젝트">
+
+      <div class="cmp-gallery__intro">
+          <div class="cmp-gallery__eyebrow t-sub-bold">선정된 작품</div>
+      </div>
+
+      <div class="cmp-gallery__progress cmp-gallery__progress--top">
+        <div class="cmp-gallery__progress-bar">
+          <div class="cmp-gallery__progress-fill" aria-hidden="true"></div>
+        </div>
+        <div class="cmp-gallery__progress-arrows">
+          <button class="cmp-gallery__arrow-btn" data-gallery-prev aria-label="이전 프로젝트">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+          </button>
+          <button class="cmp-gallery__arrow-btn" data-gallery-next aria-label="다음 프로젝트">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="cmp-gallery__track" id="gallery-track">
+
+        <!-- 1. 모디팩토리 -->
+        <a class="cmp-gallery__card" href="modifactory.html" aria-label="모디팩토리 상세 보기">
+          <div class="cmp-gallery__card-frame">
+            <span class="cmp-gallery__card-no">01 / 05</span>
+            <span class="cmp-gallery__card-arrow" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg>
+            </span>
+            <div class="cmp-gallery__card-img-wrap">
+              <img src="assets/card-modifactory.png" alt="모디팩토리" />
+            </div>
+            <div class="cmp-gallery__card-overlay">
+              <div class="cmp-gallery__card-tags">
+                <span class="cmp-gallery__card-tag">SaaS</span>
+                <span class="cmp-gallery__card-tag">B2C</span>
+                <span class="cmp-gallery__card-tag">PCB</span>
+              </div>
+              <h3 class="cmp-gallery__card-title t-body-m-bold">모디팩토리</h3>
+              <p class="cmp-gallery__card-desc t-body-s-bold">AI PCB 에디터 SaaS</p>
+            </div>
+          </div>
+        </a>
+
+        <!-- 2. 모두비 솔루션 -->
+        <a class="cmp-gallery__card" href="modube.html" aria-label="모두비 솔루션 상세 보기">
+          <div class="cmp-gallery__card-frame">
+            <span class="cmp-gallery__card-no">02 / 05</span>
+            <span class="cmp-gallery__card-arrow" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg>
+            </span>
+            <div class="cmp-gallery__card-img-wrap">
+              <img src="assets/card-modube.png" alt="모두비 솔루션" />
+            </div>
+            <div class="cmp-gallery__card-overlay">
+              <div class="cmp-gallery__card-tags">
+                <span class="cmp-gallery__card-tag">SaaS</span>
+                <span class="cmp-gallery__card-tag">B2B</span>
+                <span class="cmp-gallery__card-tag">디자인 시스템</span>
+              </div>
+              <h3 class="cmp-gallery__card-title t-body-m-bold">모두비 솔루션</h3>
+              <p class="cmp-gallery__card-desc t-body-s-bold">장애인 재택근무 SaaS | 다중 사용자 디자인 시스템 설계</p>
+            </div>
+          </div>
+        </a>
+
+        <!-- 3. 모두의러닝 -->
+        <a class="cmp-gallery__card" href="learning.html" aria-label="모두의러닝 상세 보기">
+          <div class="cmp-gallery__card-frame">
+            <span class="cmp-gallery__card-no">03 / 05</span>
+            <span class="cmp-gallery__card-arrow" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg>
+            </span>
+            <div class="cmp-gallery__card-img-wrap">
+              <img src="assets/card-learning.png" alt="모두의러닝" />
+            </div>
+            <div class="cmp-gallery__card-overlay">
+              <div class="cmp-gallery__card-tags">
+                <span class="cmp-gallery__card-tag">에듀테크</span>
+                <span class="cmp-gallery__card-tag">IA</span>
+              </div>
+              <h3 class="cmp-gallery__card-title t-body-m-bold">모두의러닝</h3>
+              <p class="cmp-gallery__card-desc t-body-s-bold">UX 플로우를 설계하여 CS억제</p>
+            </div>
+          </div>
+        </a>
+
+        <!-- 4. 내일배움카드 -->
+        <a class="cmp-gallery__card" href="nebeca.html" aria-label="내일배움카드 상세 보기">
+          <div class="cmp-gallery__card-frame">
+            <span class="cmp-gallery__card-no">04 / 05</span>
+            <span class="cmp-gallery__card-arrow" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg>
+            </span>
+            <div class="cmp-gallery__card-img-wrap">
+              <img src="assets/card-nebecca.png" alt="내일배움카드" />
+            </div>
+            <div class="cmp-gallery__card-overlay">
+              <div class="cmp-gallery__card-tags">
+                <span class="cmp-gallery__card-tag">에듀테크</span>
+                <span class="cmp-gallery__card-tag">B2C</span>
+                <span class="cmp-gallery__card-tag">AI워크플로우</span>
+              </div>
+              <h3 class="cmp-gallery__card-title t-body-m-bold">내일배움카드</h3>
+              <p class="cmp-gallery__card-desc t-body-s-bold">AI를 활용한 플랫폼 구축</p>
+            </div>
+          </div>
+        </a>
+
+        <!-- 5. 비주얼 마케팅 -->
+        <a class="cmp-gallery__card" href="sub.html" aria-label="비주얼 마케팅 상세 보기">
+          <div class="cmp-gallery__card-frame">
+            <span class="cmp-gallery__card-no">05 / 05</span>
+            <span class="cmp-gallery__card-arrow" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg>
+            </span>
+            <div class="cmp-gallery__card-img-wrap">
+              <img src="assets/card-sub.png" alt="비주얼 마케팅" />
+            </div>
+            <div class="cmp-gallery__card-overlay">
+              <div class="cmp-gallery__card-tags">
+                <span class="cmp-gallery__card-tag">marketing</span>
+                <span class="cmp-gallery__card-tag">landing</span>
+                <span class="cmp-gallery__card-tag">Performance</span>
+              </div>
+              <h3 class="cmp-gallery__card-title t-body-m-bold">비주얼 마케팅</h3>
+              <p class="cmp-gallery__card-desc t-body-s-bold">A/B 테스트 랜딩 | DisneyWorld잉글리시 마케팅 시각화</p>
+            </div>
+          </div>
+        </a>
+
+      </div>
+
+    </section>
+
+
+  </main>
+
+  <script src="scripts/layout.js" defer></script>
+  <script src="scripts/water-ripple.js" defer></script>
+  <script src="scripts/reveal.js" defer></script>
+  <script src="scripts/main.js" defer></script>
+</body>
+</html>

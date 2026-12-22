@@ -1,0 +1,730 @@
+/* ============================================================
+ * modube.css — Modube 솔루션 상세 페이지 (페이지 전용 스타일만)
+ * Figma reference: modube-수정 (204:2524)
+ *
+ * 공통 스타일(cmp-portfolio, cmp-project-header, cmp-section, cmp-project-hero,
+ * cmp-tool, cmp-bullet-list, cmp-achievement, cmp-ds-section, cmp-tab-points__dot)은
+ * base.css 에 정의되어 있음.
+ * ============================================================ */
+
+.cmp-title-group {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-08);
+}
+
+/* ============================================================
+ * 2. History — 니즈 조사 및 유사서비스 사례분석
+ * ============================================================ */
+.cmp-history-card {
+  background: var(--color-pure-white);
+  border-radius: var(--radius-24);
+  box-shadow: var(--shadow-gray);
+  padding: var(--spacing-40);
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-08);
+}
+
+/* Eyebrow pill */
+.cmp-history-eyebrow {
+  display: inline-block;
+  background: var(--color-primary100);
+  color: var(--color-primary600);
+  border-radius: var(--radius-pill);
+  padding: var(--spacing-04) var(--spacing-16);
+}
+
+.cmp-history-sub {
+  margin-top: 0;
+  margin-bottom: 0;
+  color: var(--color-secondary600);
+  text-align: center;
+  line-height: 1.6;
+}
+
+/* 3-column grid */
+.cmp-history-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--spacing-24);
+  align-items: stretch;
+}
+
+.cmp-history-col {
+  background: var(--color-secondary50);
+  border-radius: var(--radius-16);
+  padding: var(--spacing-24);
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-16);
+}
+
+.cmp-history-col--center {
+  background: var(--color-pure-white);
+  box-shadow: var(--shadow-gray);
+}
+
+.cmp-history-col__q {
+  margin: 0;
+  color: var(--color-secondary400);
+}
+
+/* Brand row */
+.cmp-history-brand {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-08);
+}
+.cmp-history-brand img { height: 28px; width: auto; object-fit: contain; }
+.cmp-history-brand span { color: var(--color-secondary900); }
+
+/* Highlight pill */
+.cmp-history-pill {
+  display: inline-block;
+  background: var(--color-primary100);
+  color: var(--color-primary600);
+  border-radius: var(--radius-pill);
+  padding: var(--spacing-04) var(--spacing-16);
+  align-self: flex-start;
+}
+
+/* Pain point list */
+.cmp-history-needs {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-08);
+}
+.cmp-history-need {
+  padding: var(--spacing-08) var(--spacing-12);
+  border-radius: var(--radius-08);
+  background: var(--color-pure-white);
+  line-height: 1.5;
+}
+.cmp-history-need--coral { color: var(--color-secondary700); }
+
+/* GOOD / BAD verdict */
+.cmp-history-verdict {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-12);
+}
+.cmp-history-verdict__row {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-08);
+}
+.cmp-history-verdict__label { display: block; }
+.cmp-history-verdict__label--good { color: #003cff; }
+.cmp-history-verdict__label--bad  { color: #ff3500; }
+.cmp-history-verdict__list {
+  margin: 0;
+  padding-left: var(--spacing-16);
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-04);
+  color: var(--color-secondary600);
+}
+.cmp-history-verdict__list li { line-height: 1.5; }
+
+/* ============================================================
+ * 3. Solution — SaaS 전환 기능 섹션
+ * ============================================================ */
+
+.cmp-solution-card {
+  padding: var(--spacing-40);
+}
+
+.cmp-solution__desc {
+  margin: var(--spacing-04) auto 0;
+  color: var(--color-secondary700);
+  text-align: center;
+  max-width: 380px;
+}
+
+.cmp-solution__banner {
+  border-radius: var(--radius-16);
+  overflow: hidden;
+  height: 337px;
+}
+
+.cmp-solution__banner img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+}
+
+.cmp-solution__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--spacing-24);
+  margin-bottom: var(--spacing-40);
+}
+
+.cmp-solution__feat {
+  background: var(--color-white);
+  border-radius: var(--radius-24);
+  border: var(--bd-01) solid var(--color-primary400);
+  box-shadow: var(--shadow-gray);
+  padding: var(--spacing-24);
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-16);
+}
+
+.cmp-solution__feat-img {
+  border-radius: var(--radius-16);
+  overflow: hidden;
+  height: 131px;
+}
+
+.cmp-solution__feat-img img,
+.cmp-solution__feat-img svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+}
+
+.cmp-solution__feat-body {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-04);
+}
+
+.cmp-solution__feat-title {
+  margin: 0;
+  color: var(--color-secondary900);
+}
+
+.cmp-solution__feat-desc {
+  margin: 0;
+  color: var(--color-secondary600);
+}
+
+/* ============================================================
+ * 4. Brand Foundation — 2×2 surface grid
+ * ============================================================ */
+.cmp-foundation-set {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: var(--spacing-24);
+}
+
+.cmp-surface {
+  position: relative;
+  padding: var(--spacing-24);
+  border-radius: var(--radius-16);
+  background: var(--color-pure-white);
+  box-shadow: var(--shadow-blur);
+  border: var(--bd-01) solid var(--color-secondary50);
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-12);
+}
+.cmp-surface--col2 { grid-column: span 2; }
+.cmp-surface--tall {
+  grid-column: 1 / -1;
+}
+
+.cmp-surface__title { margin: 0; color: var(--color-secondary700); }
+.cmp-surface__desc  { margin: 0; color: var(--color-secondary600); }
+
+.cmp-surface__figure {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.cmp-surface__figure img { height: 26px; width: auto; max-width: 100%; }
+
+.cmp-logo-figure { min-height: 50px; justify-content: flex-start; }
+
+.cmp-surface .cmp-title-group {
+  margin-bottom: var(--spacing-16);
+}
+
+.cmp-digital-rules {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-40);
+}
+.cmp-clear-space {
+  flex: 1;
+  display: flex;
+  align-items: center;
+}
+.cmp-digital-rules img,
+.cmp-clear-space img { height: 60px; width: auto; max-width: 100%; }
+
+/* Color palette */
+.cmp-palette-block {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-08);
+  padding-top: var(--spacing-16);
+}
+.cmp-palette-block:not(:last-child) {
+  margin-bottom: var(--spacing-16);
+}
+.cmp-palette-block--horizontal {
+  flex: 1;
+  padding-top: 0;
+}
+.cmp-palette-block--horizontal:not(:last-child) {
+  margin-bottom: 0;
+}
+.cmp-palette-block--horizontal + .cmp-palette-block--horizontal {
+  padding-left: var(--spacing-24);
+  border-left: var(--bd-01) solid var(--color-secondary100);
+}
+.cmp-palette-wrap {
+  display: flex;
+  gap: var(--spacing-24);
+}
+.cmp-palette-row {
+  display: flex;
+  gap: var(--spacing-12);
+  margin-bottom: var(--spacing-08);
+}
+.cmp-swatch {
+  width: 64px;
+  height: 64px;
+  border-radius: var(--radius-08);
+  background: var(--sw, var(--color-secondary200));
+}
+.cmp-palette-block .t-sub-bold { color: var(--color-secondary700); margin: 0; }
+.cmp-palette-block .t-sub      { color: var(--color-secondary500); margin: 0; }
+.cmp-palette-block__highlight  { color: var(--color-primary500); }
+
+/* Mono stack */
+.cmp-mono-stack {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-12);
+}
+.cmp-mono-stack img {
+  max-height: 60px;
+  width: auto;
+  object-fit: contain;
+  border-radius: var(--radius-08);
+}
+
+/* ============================================================
+ * 4. Design System
+ * ============================================================ */
+.cmp-btn-specs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--spacing-40);
+}
+.cmp-btn-spec {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--spacing-08);
+  text-align: center;
+}
+.cmp-btn-spec__figure {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  min-height: 130px;
+}
+.cmp-btn-spec__figure img { max-width: 100%; height: auto; }
+.cmp-btn-spec__title { margin: 0; color: var(--color-secondary900); }
+.cmp-btn-spec__desc  { margin: 0; color: var(--color-secondary600); text-align: left; }
+
+/* ds-pair — 평면 스타일 + 가운데 구분선 */
+.cmp-ds-pair {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--spacing-24);
+}
+.cmp-ds-pair__col {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-16);
+}
+.cmp-ds-pair > .cmp-ds-pair__col + .cmp-ds-pair__col {
+  padding-left: var(--spacing-40);
+  border-left: var(--bd-01) solid var(--color-secondary100);
+}
+
+.cmp-ds-divider {
+  border: none;
+  border-top: var(--bd-01) solid var(--color-secondary100);
+  margin: var(--spacing-40) 0;
+}
+
+.cmp-ds-section__intro {
+  margin-bottom: var(--spacing-24);
+}
+.cmp-ds-section__intro--row {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: var(--spacing-40);
+}
+.cmp-ds-section__intro h3 { margin: 0 0 var(--spacing-08); color: var(--color-secondary900); }
+.cmp-ds-section__intro p  { margin: 0; color: var(--color-secondary500); }
+
+.cmp-code-badge {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: fit-content;
+  margin-inline-start: auto;
+  padding: var(--spacing-12) var(--spacing-24);
+  border-radius: var(--radius-08);
+  background: var(--color-secondary700);
+  color: var(--color-pure-white);
+  font-family: 'JetBrains Mono', Consolas, Monaco, monospace;
+  font-size: 13px;
+  white-space: nowrap;
+}
+.cmp-mono {
+  font-family: 'JetBrains Mono', Consolas, Monaco, monospace;
+  font-size: 14px;
+  color: var(--color-secondary600);
+}
+
+/* Table */
+.cmp-ds-table {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+.cmp-ds-table__head,
+.cmp-ds-table__row {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: var(--spacing-16);
+  padding: var(--spacing-16) var(--spacing-24);
+}
+.cmp-ds-table__head {
+  color: var(--color-secondary500);
+  border-bottom: var(--bd-01) solid var(--color-secondary100);
+}
+.cmp-ds-table__row {
+  color: var(--color-secondary700);
+}
+.cmp-ds-table__row + .cmp-ds-table__row,
+.cmp-ds-table__head + .cmp-ds-table__row {
+  border-top: var(--bd-01) solid var(--color-secondary100);
+}
+.cmp-ds-table__row > :nth-child(2) { color: var(--color-primary500); }
+
+/* Spacing / Typography pair */
+.cmp-spacing-demo {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: var(--spacing-16);
+}
+.cmp-spacing-demo__col {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: var(--spacing-16);
+  padding: var(--spacing-16) var(--spacing-24);
+  border-radius: var(--radius-16);
+  background: var(--color-secondary50);
+}
+.cmp-spacing-demo__col p { margin: 0; }
+.cmp-spacing-demo__col .t-sub-bold { color: var(--color-secondary500); }
+.cmp-spacing-demo__col .t-body-s   { color: var(--color-primary500); }
+.cmp-spacing-demo__rw {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--spacing-16);
+}
+.cmp-spacing-demo__rw .t-sub { color: var(--color-secondary500); margin: 0; }
+.cmp-spacing-demo__rw .t-body-s { color: var(--color-primary500); margin: 0; }
+.cmp-unit { color: var(--color-secondary400); font-weight: 400; }
+
+.cmp-typo-pair__icon {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-08);
+}
+.cmp-typo-pair__icon img { height: 32px; width: auto; }
+
+.cmp-typo-pair {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--spacing-16);
+}
+.cmp-typo-pair__col {
+  padding: var(--spacing-16) var(--spacing-24);
+  border-radius: var(--radius-16);
+  background: var(--color-secondary50);
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-08);
+}
+.cmp-typo-pair__col p { margin: 0; }
+.cmp-typo-pair__col .t-sub-bold { color: var(--color-secondary500); }
+.cmp-typo-pair__big {
+  color: var(--color-primary500);
+  margin: 0;
+}
+.cmp-typo-pair__col .t-body-s { color: var(--color-secondary700); }
+
+/* ============================================================
+ * Scroll Hint
+ * ============================================================ */
+.cmp-project-hero {
+  position: relative;
+}
+.cmp-scroll-hint {
+  position: absolute;
+  bottom: 12%;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 10;
+  animation: cmp-scroll-fade 1.8s ease-in-out infinite;
+}
+.cmp-scroll-hint__path {
+  stroke: var(--color-pure-white);
+}
+
+@keyframes cmp-scroll-fade {
+  0%, 100% { opacity: 0.3; transform: translateY(0); }
+  50%       { opacity: 1;   transform: translateY(6px); }
+}
+
+/* ============================================================
+ * Modube Hero — 배경 패널 + 오브젝트 이미지
+ * ============================================================ */
+.cmp-modube-hero__stage {
+  position: relative;
+  max-width: var(--sz-1280);
+  margin-inline: auto;
+  padding-inline: var(--layout-padding-pc);
+  border-radius: var(--radius-24);
+  overflow: hidden;
+}
+.cmp-modube-hero__stage::before {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 33%;
+  background: var(--color-modube);
+  border-radius: var(--radius-24);
+  z-index: 0;
+}
+.cmp-modube-hero__stage > img:first-child {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 580px;
+  object-fit: contain;
+  position: relative;
+  z-index: 1;
+}
+
+/* 플로팅 이미지 */
+@keyframes cmp-float {
+  0%, 100% { transform: translateY(0); }
+  50%       { transform: translateY(-10px); }
+}
+.cmp-modube-hero__float {
+  position: absolute;
+  z-index: 2;
+  max-width: 342px;
+  width: auto;
+  animation: cmp-float 3.6s ease-in-out infinite;
+  pointer-events: none;
+}
+.cmp-modube-hero__float--01 {
+  left: calc(var(--layout-padding-pc) + 6%);
+  bottom: 28%;
+  animation-delay: 0s;
+}
+.cmp-modube-hero__float--03 {
+  right: calc(var(--layout-padding-pc) + 6%);
+  top: 30%;
+  animation-delay: 2.4s;
+}
+
+/* 이미지 위 하단 오버레이 메타 */
+.cmp-modube-hero__meta {
+  position: absolute;
+  bottom: 0;
+  right: var(--layout-padding-pc);
+  z-index: 3;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: var(--spacing-16);
+  padding: 0 var(--spacing-40) var(--spacing-24);
+}
+.cmp-modube-hero__meta-right {
+  text-align: right;
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-08);
+  max-width: 320px;
+}
+.cmp-modube-hero__meta-right p { margin: 0; color: var(--color-pure-white); }
+.cmp-modube-hero__meta .cmp-tool-row {
+  width: fit-content;
+  flex-shrink: 0;
+}
+
+/* ============================================================
+ * Modube Hero — 피그마 레이아웃 (보류)
+ * ============================================================ */
+
+/* 타이틀 중앙 정렬 */
+.cmp-modube-hero__title-wrap {
+  text-align: center;
+  max-width: var(--sz-1280);
+  margin-inline: auto;
+  margin-bottom: var(--spacing-24);
+}
+.cmp-modube-hero__title-wrap .cmp-tag-row {
+  max-width: none;
+  flex-wrap: nowrap;
+  justify-content: center;
+  margin-bottom: var(--spacing-16);
+}
+
+.cmp-modube-hero__title-wrap .cmp-project-hero__title {
+  margin: 0 0 var(--spacing-08);
+}
+.cmp-modube-hero__title-wrap .cmp-project-hero__sub {
+  margin: 0;
+  color: var(--color-secondary700);
+}
+
+/* 배경 스테이지 */
+.cmp-modube-hero__stage {
+  position: relative;
+  max-width: var(--sz-1280);
+  margin-inline: auto;
+  padding-inline: var(--layout-padding-pc);
+  height: 600px;
+}
+
+/* ============================================================
+ * Responsive — 태블릿 (1023px 이하)
+ * ============================================================ */
+@media (max-width: 1023px) {
+  .cmp-modube-hero__meta {
+    right: auto;
+    left: var(--layout-padding-pc);
+    align-items: flex-start;
+  }
+  .cmp-modube-hero__meta-right {
+    text-align: left;
+  }
+}
+
+/* ============================================================
+ * Visual Wrap — 업무 누락을 막는 최적화 디자인 (초록 컨테이너)
+ * ============================================================ */
+.cmp-visual-wrap {
+  background: var(--color-modube);
+  border-radius: var(--radius-24);
+  padding: var(--spacing-40);
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-40);
+}
+
+.cmp-visual-wrap .cmp-section__title { color: var(--color-pure-white); }
+.cmp-visual-wrap .cmp-section__lede  { color: var(--color-pure-white); }
+
+
+
+/* ============================================================
+ * Visual Note — 공통 유리형 주석 카드
+ * ============================================================ */
+.cmp-visual-note {
+  position: absolute;
+  background: rgba(255, 255, 255, 0.7);
+  border: var(--bd-02) solid var(--color-pure-white);
+  border-radius: var(--radius-16);
+  padding: var(--spacing-16) var(--spacing-24);
+  box-shadow: var(--shadow-gray);
+  color: var(--color-modube);
+  max-width: 360px;
+}
+.cmp-visual-note p { margin-top: 0; margin-bottom: 0; }
+
+/* 히어로 대시보드 주석 위치 */
+.cmp-visual-note--tl { top: 35%; left: 7%; }
+.cmp-visual-note--br { bottom: 33%; right: 5%; }
+
+/* 패널 카드 내 주석 위치 */
+.cmp-visual-note--panel-tl { top: var(--spacing-16); left: var(--spacing-16); }
+.cmp-visual-note--panel-br { bottom: calc(var(--spacing-16) + 14%); right: 0; }
+
+/* ── Visual Frame (5. Visual 섹션 이미지 래퍼) ── */
+.cmp-visual-frame { position: relative; }
+.cmp-visual-frame img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: var(--radius-16);
+}
+
+/* ============================================================
+ * Master 대시보드 섹션 (6. Visual)
+ * ============================================================ */
+.cmp-master-hero {
+  position: relative;
+  margin-bottom: var(--spacing-40);
+}
+.cmp-master-hero img {
+  width: 100%;
+  max-width: 880px;
+  height: auto;
+  display: block;
+  border-radius: var(--radius-16);
+  margin-inline: auto;
+}
+
+.cmp-master-panel {
+  display: flex;
+  gap: var(--spacing-40);
+  align-items: flex-start;
+}
+.cmp-master-panel__card {
+  flex: 1.2;
+  background: var(--color-pure-white);
+  border-radius: var(--radius-24);
+  padding: var(--spacing-24);
+  box-shadow: var(--shadow-gray);
+}
+.cmp-master-panel__detail {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-40);
+}
+.cmp-master-panel__frame { position: relative; }
+.cmp-master-panel__frame img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: var(--radius-16);
+}
+.cmp-master-panel__title {
+  color: var(--color-secondary900);
+  margin-top: 0;
+  margin-bottom: var(--spacing-08);
+}
+.cmp-master-panel__desc {
+  color: var(--color-secondary600);
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
