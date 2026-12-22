@@ -171,7 +171,8 @@
  * 라이트: rgba(255,255,255,0.7) 흰 유리 / 다크: 어두운 유리 surface 로 전환 */
 [data-theme="dark"] .cmp-visual-note,
 [data-theme="dark"] .cmp-learning-insight,
-[data-theme="dark"] .cmp-nebeca-insight {
+[data-theme="dark"] .cmp-nebeca-insight,
+[data-theme="dark"] .cmp-mf-note {
   background: rgba(30, 31, 43, 0.88);
   border-color: rgba(255, 255, 255, 0.08);
   color: var(--color-secondary700);
@@ -246,3 +247,33 @@
   color: var(--color-secondary700);
   background: rgba(30, 31, 43, 0.7);
 }
+
+/* ============================================================
+ * 4. 색이 고정돼 있어 다크에서 읽히지 않던 곳 보정 (2026-12 검수)
+ * ============================================================ */
+
+/* 4-1. 프로젝트 Hero 색 띠 위의 팀·역할 글자 — 라이트와 같은 흰 글자 유지
+ *      (--color-pure-white 가 다크에서 어두운 surface 로 반전됨) */
+[data-theme="dark"] .cmp-modube-hero__meta-right p { color: #ffffff; }
+
+/* 4-2. 모두비 User Visual — 브랜드 초록 배경 위 제목·설명은 흰 글자 유지 */
+[data-theme="dark"] .cmp-visual-wrap .cmp-section__title { color: #ffffff; }
+[data-theme="dark"] .cmp-visual-wrap .cmp-section__lede  { color: rgba(255, 255, 255, 0.88); }
+
+/* 4-3. 인덱스 카드 화살표 버튼 — 번호 배지와 같은 어두운 유리 */
+[data-theme="dark"] .cmp-gallery__card-arrow {
+  background: rgba(40, 42, 58, 0.7);
+  color: var(--color-secondary700);
+}
+
+/* 4-4. 고정된 진한 파랑·초록 라벨 — 어두운 배경용 밝은 톤 */
+[data-theme="dark"] .cmp-history-verdict__label--good,
+[data-theme="dark"] .cmp-journey-flow__platform--gov { color: #6b9fff; }
+[data-theme="dark"] .cmp-journey-flow__platform--gov { background: rgba(107, 159, 255, 0.14); }
+[data-theme="dark"] .cmp-journey-flow__badge--ready {
+  background: rgba(76, 195, 138, 0.16);
+  color: #4cc38a;
+}
+
+/* 4-5. 내배카 사용자 여정의 연결 설명 — 회색 위 회색 글자 */
+[data-theme="dark"] .cmp-journey-flow__connector-note { color: var(--color-secondary600); }

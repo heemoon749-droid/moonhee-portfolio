@@ -643,6 +643,8 @@
 
 .cmp-visual-wrap .cmp-section__title { color: var(--color-pure-white); }
 .cmp-visual-wrap .cmp-section__lede  { color: var(--color-pure-white); }
+/* 초록 배경 위 아이브로우 — 코랄 글자는 대비가 낮아 밝은 톤으로 (라이트·다크 공통) */
+.cmp-visual-wrap .cmp-history-eyebrow { color: #ffe1d6; }
 
 
 
