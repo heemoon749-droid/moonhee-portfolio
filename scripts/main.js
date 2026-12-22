@@ -26,7 +26,7 @@
 
     /* 카드 인덱스 기반 이동 — 직접 보간해 부드럽게 넘김 */
     const cards = Array.from(track.querySelectorAll('.cmp-gallery__card'));
-    const AUTO_INTERVAL = 1500;   // 자동 넘김 간격(ms)
+    const AUTO_INTERVAL = 2200;   // 자동 넘김 간격(ms)
     const SLIDE_DURATION = 900;   // 한 장 넘어가는 시간(ms)
     const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     let currentIndex = 0;
