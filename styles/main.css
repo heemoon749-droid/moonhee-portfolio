@@ -468,7 +468,7 @@
 /* Card */
 .cmp-gallery__card {
   flex: 0 0 auto;
-  width: clamp(272px, 36vw, 476px);
+  width: clamp(272px, 30vw, 430px);
   scroll-snap-align: start;
   display: block;
   text-decoration: none;
@@ -482,7 +482,7 @@
 
 .cmp-gallery__card-frame {
   position: relative;
-  height: 527px;
+  height: 480px;
   border-radius: var(--radius-24);
   overflow: hidden;
   background: var(--color-pure-white);
