@@ -36,6 +36,8 @@
   padding-inline: var(--layout-padding-pc);
   color: var(--color-secondary900);
 }
+/* 섹션 안에 놓인 마커 — 섹션 배경 위에 붙음 */
+.cmp-section > .cmp-part-marker { margin-bottom: var(--spacing-80); }
 .cmp-part-marker__title {
   display: flex;
   align-items: baseline;
