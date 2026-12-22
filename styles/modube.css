@@ -16,10 +16,12 @@
 /* ============================================================
  * 2. History — 니즈 조사 및 유사서비스 사례분석
  * ============================================================ */
+/* .cmp-surface 와 같은 박스: 16px 모서리, 옅은 테두리, 뉴모피즘 그림자 */
 .cmp-history-card {
   background: var(--color-pure-white);
-  border-radius: var(--radius-24);
-  box-shadow: var(--shadow-gray);
+  border-radius: var(--radius-16);
+  border: var(--bd-01) solid var(--color-secondary50);
+  box-shadow: var(--shadow-blur);
   padding: var(--spacing-40);
   display: flex;
   flex-direction: column;
@@ -58,9 +60,11 @@
   gap: var(--spacing-16);
 }
 
+/* 흰 박스 열 — .cmp-surface 와 같은 디자인 (문제점 조사 열은 기본 회색 유지) */
 .cmp-history-col--center {
   background: var(--color-pure-white);
-  box-shadow: var(--shadow-gray);
+  border: var(--bd-01) solid var(--color-secondary50);
+  box-shadow: var(--shadow-blur);
 }
 
 .cmp-history-col__q {
