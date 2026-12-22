@@ -71,9 +71,11 @@
   flex-direction: column;
   gap: var(--spacing-12);
   padding: var(--spacing-24);
-  border-radius: var(--radius-16);
   background: var(--color-pure-white);
-  box-shadow: var(--shadow-gray);
+  /* 모두비 .cmp-surface 와 같은 박스: 16px 모서리, 옅은 테두리, 뉴모피즘 그림자 */
+  border-radius: var(--radius-16);
+  border: var(--bd-01) solid var(--color-secondary50);
+  box-shadow: var(--shadow-blur);
   color: var(--color-secondary700);
 }
 .cmp-mf-problem h3 { margin: 0; color: var(--color-secondary900); }
@@ -132,9 +134,11 @@
   grid-template-columns: 269fr 870fr;
   gap: var(--spacing-40);
   padding-block: var(--spacing-24);
-  border-radius: var(--radius-24);
   background: var(--color-pure-white);
-  box-shadow: var(--shadow-gray);
+  /* 모두비 .cmp-surface 와 같은 박스: 16px 모서리, 옅은 테두리, 뉴모피즘 그림자 */
+  border-radius: var(--radius-16);
+  border: var(--bd-01) solid var(--color-secondary50);
+  box-shadow: var(--shadow-blur);
   margin-bottom: var(--spacing-24);
 }
 .cmp-section > .cmp-mf-spec { max-width: calc(var(--sz-1280) - var(--layout-padding-pc) * 2); padding-inline: var(--spacing-24); }
@@ -156,9 +160,11 @@
 }
 .cmp-mf-delivery__card {
   padding: var(--spacing-24);
-  border-radius: var(--radius-16);
   background: var(--color-pure-white);
-  box-shadow: var(--shadow-gray);
+  /* 모두비 .cmp-surface 와 같은 박스: 16px 모서리, 옅은 테두리, 뉴모피즘 그림자 */
+  border-radius: var(--radius-16);
+  border: var(--bd-01) solid var(--color-secondary50);
+  box-shadow: var(--shadow-blur);
   color: var(--color-secondary700);
 }
 .cmp-mf-delivery__card h3 { margin: 0 0 var(--spacing-08); color: var(--color-secondary900); }
