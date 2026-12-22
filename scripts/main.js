@@ -51,15 +51,24 @@
       rafId = requestAnimationFrame(tick);
     };
 
+    /* 정지 위치는 세 곳: 처음 → 한 장 넘긴 자리 → 끝. 끝을 보여준 뒤 처음으로 되돌아옴 */
+    const getStops = () => {
+      const max = Math.max(0, track.scrollWidth - track.clientWidth);
+      const step = cards.length > 1 ? cards[1].offsetLeft - cards[0].offsetLeft : max;
+      if (max <= 1) return [0];
+      if (step >= max - 1) return [0, max];
+      return [0, step, max];
+    };
+
     const scrollToCard = (dir) => {
-      const max = track.scrollWidth - track.clientWidth;
-      const atEnd = track.scrollLeft >= max - 1;
-      const atStart = track.scrollLeft <= 1;
-      if (dir > 0 && atEnd) currentIndex = 0;                       // 끝에서는 처음으로
-      else if (dir < 0 && atStart) currentIndex = cards.length - 1; // 처음에서는 끝으로
-      else currentIndex = (currentIndex + dir + cards.length) % cards.length;
-      const left = Math.min(cards[currentIndex].offsetLeft - cards[0].offsetLeft, max);
-      animateTo(left);
+      const stops = getStops();
+      /* 사용자가 직접 스크롤했을 수 있으므로 현재 위치에서 가장 가까운 정지 위치를 기준으로 삼음 */
+      let nearest = 0;
+      stops.forEach((left, i) => {
+        if (Math.abs(left - track.scrollLeft) < Math.abs(stops[nearest] - track.scrollLeft)) nearest = i;
+      });
+      currentIndex = (nearest + dir + stops.length) % stops.length;
+      animateTo(stops[currentIndex]);
     };
 
     let autoTimer = null;
