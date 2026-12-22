@@ -294,3 +294,15 @@
   color: var(--color-secondary700);
   margin-right: var(--spacing-08);
 }
+
+/* ============================================================
+ * 흰 박스 통일 — 모두비 .cmp-surface 와 같은 디자인
+ * (16px 모서리, 옅은 테두리, 뉴모피즘 그림자)
+ * 대상: Background 박스, Core Features 카드
+ * ============================================================ */
+.cmp-learning .cmp-history-card,
+.cmp-step-row__step {
+  border-radius: var(--radius-16);
+  border: var(--bd-01) solid var(--color-secondary50);
+  box-shadow: var(--shadow-blur);
+}
