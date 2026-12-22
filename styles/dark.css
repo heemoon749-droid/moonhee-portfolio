@@ -277,3 +277,25 @@
 
 /* 4-5. 내배카 사용자 여정의 연결 설명 — 회색 위 회색 글자 */
 [data-theme="dark"] .cmp-journey-flow__connector-note { color: var(--color-secondary600); }
+
+/* ============================================================
+ * 5. 다크 모드 2차 보정 (2026-12)
+ * ============================================================ */
+
+/* 5-1. 인덱스 카드 hover 그림자 — 라이트용 흰 빛이 그대로 나오던 것을 어두운 톤으로 */
+[data-theme="dark"] .cmp-gallery__card:hover .cmp-gallery__card-frame {
+  border-color: rgba(236, 138, 112, 0.4);
+  box-shadow:
+    -8px -8px 20px rgba(60, 62, 80, 0.25),
+    20px 20px 48px rgba(236, 138, 112, 0.16),
+    inset 1px 1px 2px rgba(255, 255, 255, 0.05);
+}
+
+/* 5-2. 모두비 Hero 플로팅 코멘트 — 흰 유리 PNG 이미지를 반전해 어두운 유리로
+ *      (invert 로 밝기를 뒤집고 hue-rotate 로 색상은 원래대로 돌림) */
+[data-theme="dark"] .cmp-modube-hero__float {
+  filter: invert(1) hue-rotate(180deg);
+}
+
+/* 5-3. 툴 아이콘 칩 — 다크에서도 흰 배경 유지 */
+[data-theme="dark"] .cmp-tool { background: #ffffff; }

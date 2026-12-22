@@ -121,10 +121,11 @@
 .cmp-notebook-mockup__scroll {
   position: absolute;
   /* 노트북 화면 내부 영역 — img_notebook02.png 에 맞춰 조정 */
-  top: calc(6.5% + 8px);
+  /* 투명 영역: x 308–1824 / 2126, y 106–1092 / 1283 */
+  top: 8.3%;
   left: 14.5%;
-  right: 14.5%;
-  bottom: 14%;
+  right: 14.2%;
+  bottom: 14.8%;
   overflow-y: auto;
   overflow-x: hidden;
   z-index: 1;
@@ -305,4 +306,10 @@
   border-radius: var(--radius-16);
   border: var(--bd-01) solid var(--color-secondary50);
   box-shadow: var(--shadow-blur);
+}
+
+/* 섹션 직계 자식에 걸리는 좌우 패딩을 없애, 스크롤 화면이 노트북 프레임 밖으로 나오지 않게 함 */
+.cmp-section > .cmp-notebook-mockup { padding-inline: 0; }
+@media (max-width: 1023px) {
+  .cmp-section > .cmp-notebook-mockup { margin-inline: var(--layout-padding-table); }
 }

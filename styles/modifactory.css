@@ -211,9 +211,9 @@
 .cmp-mf-landing__scroll {
   position: absolute;
   z-index: 1;
-  top: 8.1%;
-  left: 15.9%;
-  right: 13.8%;
+  top: 8.25%;
+  left: 16.1%;
+  right: 13.9%;
   bottom: 15%;
   overflow-x: hidden;
   overflow-y: auto;
@@ -229,7 +229,7 @@
 .cmp-mf-landing__hint {
   position: absolute;
   z-index: 3;
-  right: var(--layout-padding-pc);
+  right: 0;
   bottom: 22%;
   width: 64px;
   height: auto;
@@ -290,4 +290,10 @@
 }
 @media (max-width: 599px) {
   .cmp-mf-problems { grid-template-columns: 1fr; }
+}
+
+/* 섹션 직계 자식에 걸리는 좌우 패딩을 없애, 스크롤 화면이 노트북 프레임 밖으로 나오지 않게 함 */
+.cmp-section > .cmp-mf-landing { padding-inline: 0; }
+@media (max-width: 1023px) {
+  .cmp-section > .cmp-mf-landing { margin-inline: var(--layout-padding-table); }
 }
