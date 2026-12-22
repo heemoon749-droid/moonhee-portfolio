@@ -20,11 +20,17 @@
   border: var(--bd-02) solid var(--color-pure-white);
   border-radius: var(--radius-16);
   background: rgba(255, 255, 255, 0.7);
-  box-shadow: 20px 20px 20px rgba(27, 95, 201, 0.08);
+  /* 모두비 히어로 코멘트(img_floting)와 같은 그림자 · 같은 플로팅(cmp-float, modube.css) */
+  box-shadow: 20px 20px 20px rgba(224, 122, 95, 0.08);
   color: var(--color-secondary900);
+  animation: cmp-float 3.6s ease-in-out infinite;
+  pointer-events: none;
 }
-.cmp-mf-note--landing { right: 2%; top: 28%; }
-.cmp-mf-note--editor  { left: 4%; bottom: 20%; max-width: none; }
+.cmp-mf-note--landing { right: 2%; top: 28%; animation-delay: 2.4s; }
+.cmp-mf-note--editor  { left: 4%; bottom: 20%; max-width: none; animation-delay: 0s; }
+@media (prefers-reduced-motion: reduce) {
+  .cmp-mf-note { animation: none; }
+}
 
 /* ---------- Part marker ---------- */
 .cmp-part-marker {
@@ -221,7 +227,7 @@
 
 /* ---------- Responsive ---------- */
 @media (max-width: 1023px) {
-  .cmp-mf-note { position: static; max-width: none; margin-top: var(--spacing-12); }
+  .cmp-mf-note { position: static; max-width: none; margin-top: var(--spacing-12); animation: none; }
   .cmp-part-marker { padding-inline: var(--layout-padding-table); flex-wrap: wrap; }
   .cmp-mf-problems { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .cmp-mf-solution-pair,
