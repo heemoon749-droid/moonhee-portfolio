@@ -697,14 +697,15 @@
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
   gap: var(--spacing-24);
-  align-items: start;
+  align-items: stretch;   /* 좌우 열의 위·아래 높이를 맞춤 */
 }
 .cmp-rulebook__docs {
   display: flex;
   flex-wrap: wrap;
+  align-content: flex-start;
   gap: var(--spacing-16);
 }
-.cmp-rulebook__docs .cmp-point-line { width: 100%; margin-bottom: 0; padding-inline: var(--spacing-24); }
+.cmp-rulebook__docs .cmp-point-line { width: 100%; margin-top: 0; margin-bottom: 0; padding-inline: var(--spacing-24); }
 .cmp-rulebook__doc {
   width: 100%;
   height: auto;
@@ -713,7 +714,7 @@
 .cmp-rulebook__areas {
   display: flex;
   flex-direction: column;
-  gap: var(--spacing-24);
+  gap: calc(var(--spacing-24) - var(--spacing-04));   /* 왼쪽 캡처 높이에 맞춤 */
 }
 /* 모두비 .cmp-surface 와 같은 흰 박스 */
 .cmp-rule-card {
@@ -723,6 +724,7 @@
   padding: var(--spacing-24);
   box-shadow: var(--shadow-blur);
 }
+.cmp-rulebook__areas .cmp-rule-card { flex: 1; }   /* 두 박스가 왼쪽 열 높이를 나눠 채움 */
 .cmp-rule-card__head {
   display: flex;
   align-items: center;
@@ -747,7 +749,7 @@
   list-style: none;
   display: flex;
   flex-direction: column;
-  gap: var(--spacing-12);
+  gap: var(--spacing-08);
   color: var(--color-secondary700);
 }
 .cmp-rule-card__list li::before { content: '· '; }
@@ -826,7 +828,7 @@
 .cmp-target-mockup__hint {
   position: absolute;
   z-index: 3;
-  right: -32px;
+  right: -88px;   /* 태블릿과 겹치지 않게 바깥으로 24px 띄움 */
   bottom: 22%;
   width: 64px;
   height: auto;
@@ -843,3 +845,10 @@
 
 /* 페이지 모음 배너 바로 다음 섹션 — 배너와 붙지 않게 위쪽 간격 */
 .cmp-bnr-full + .cmp-section { margin-top: var(--spacing-80); }
+
+/* 태블릿 화면 속 이미지를 18px 키움 (좌우 9px씩, 넘치는 부분은 화면 영역에서 잘림) */
+.cmp-target-mockup__screen img {
+  width: calc(100% + 18px);
+  max-width: none;
+  margin-left: -9px;
+}

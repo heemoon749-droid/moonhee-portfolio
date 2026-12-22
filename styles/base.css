@@ -751,6 +751,7 @@ body[data-layout="project"] .cmp-floating-nav {
   display: flex;
   align-items: center;
   gap: var(--spacing-12);
+  margin-top: 0;
   margin-bottom: var(--spacing-40);
   padding-block: var(--spacing-16);
   border-radius: var(--radius-16);
