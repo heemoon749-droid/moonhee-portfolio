@@ -237,6 +237,12 @@
   background: var(--color-white);
   color: var(--color-secondary700);
 }
+/* 조사 박스 3개 — 모두비 .cmp-surface 와 같은 흰 박스 (결과 카드는 기존 유지) */
+.cmp-mf-research__col {
+  background: var(--color-pure-white);
+  border: var(--bd-01) solid var(--color-secondary50);
+  box-shadow: var(--shadow-blur);
+}
 .cmp-mf-research__label { color: var(--color-primary500); }
 .cmp-mf-research__col img { display: block; width: 100%; height: auto; border-radius: var(--radius-08); }
 .cmp-mf-research__col p,

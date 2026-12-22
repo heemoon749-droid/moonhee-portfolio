@@ -244,6 +244,7 @@
   margin: 0;
   flex: 1;
   border-radius: var(--radius-16);
+  border: var(--bd-01) solid var(--color-secondary50);
   overflow: hidden;
   box-shadow: var(--shadow-blur);
   background: var(--color-pure-white);
@@ -259,7 +260,9 @@
   flex-direction: column;
   gap: var(--spacing-16);
   padding: var(--spacing-16);
-  border-radius: var(--radius-24);
+  /* 모두비 .cmp-surface 와 같은 흰 박스 */
+  border-radius: var(--radius-16);
+  border: var(--bd-01) solid var(--color-secondary50);
   background: var(--color-pure-white);
   box-shadow: var(--shadow-blur);
   max-width: 260px;
