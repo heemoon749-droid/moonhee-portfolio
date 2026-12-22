@@ -24,32 +24,59 @@
     track.addEventListener('scroll', updateProgress, { passive: true });
     updateProgress();
 
-    /* 카드 인덱스 기반 이동 */
+    /* 카드 인덱스 기반 이동 — 직접 보간해 부드럽게 넘김 */
     const cards = Array.from(track.querySelectorAll('.cmp-gallery__card'));
+    const AUTO_INTERVAL = 1500;   // 자동 넘김 간격(ms)
+    const SLIDE_DURATION = 900;   // 한 장 넘어가는 시간(ms)
+    const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     let currentIndex = 0;
+    let rafId = null;
+
+    const easeInOut = (t) => (t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2);
+
+    const animateTo = (left) => {
+      cancelAnimationFrame(rafId);
+      if (reduceMotion) { track.scrollLeft = left; return; }
+      const from = track.scrollLeft;
+      const delta = left - from;
+      if (Math.abs(delta) < 1) return;
+      const start = performance.now();
+      track.style.scrollSnapType = 'none';   // 보간 중에는 스냅이 끼어들지 않게
+      const tick = (now) => {
+        const t = Math.min(1, (now - start) / SLIDE_DURATION);
+        track.scrollLeft = from + delta * easeInOut(t);
+        if (t < 1) rafId = requestAnimationFrame(tick);
+        else track.style.scrollSnapType = '';
+      };
+      rafId = requestAnimationFrame(tick);
+    };
 
     const scrollToCard = (dir) => {
-      currentIndex = (currentIndex + dir + cards.length) % cards.length;
-      const target = cards[currentIndex];
-      track.scrollTo({ left: target.offsetLeft, behavior: 'smooth' });
+      const max = track.scrollWidth - track.clientWidth;
+      const atEnd = track.scrollLeft >= max - 1;
+      const atStart = track.scrollLeft <= 1;
+      if (dir > 0 && atEnd) currentIndex = 0;                       // 끝에서는 처음으로
+      else if (dir < 0 && atStart) currentIndex = cards.length - 1; // 처음에서는 끝으로
+      else currentIndex = (currentIndex + dir + cards.length) % cards.length;
+      const left = Math.min(cards[currentIndex].offsetLeft - cards[0].offsetLeft, max);
+      animateTo(left);
     };
+
+    let autoTimer = null;
+    const startAuto = () => {
+      clearInterval(autoTimer);
+      autoTimer = setInterval(() => scrollToCard(1), AUTO_INTERVAL);
+    };
+    const resetAuto = startAuto;
 
     if (prevBtn) prevBtn.addEventListener('click', () => { resetAuto(); scrollToCard(-1); });
     if (nextBtn) nextBtn.addEventListener('click', () => { resetAuto(); scrollToCard(1); });
 
-    /* 3초 자동 슬라이드 */
-    let autoTimer = setInterval(() => scrollToCard(1), 3000);
-
-    const resetAuto = () => {
-      clearInterval(autoTimer);
-      autoTimer = setInterval(() => scrollToCard(1), 3000);
-    };
+    startAuto();
 
     /* 마우스가 트랙 위에 있을 때 일시 정지 */
     track.addEventListener('mouseenter', () => clearInterval(autoTimer));
-    track.addEventListener('mouseleave', () => {
-      autoTimer = setInterval(() => scrollToCard(1), 3000);
-    });
+    track.addEventListener('mouseleave', startAuto);
   }
 
   /* ----------------------------------------------------------
