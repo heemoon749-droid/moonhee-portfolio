@@ -112,11 +112,9 @@
 .cmp-mf-solution-pair .cmp-mf-solution { margin-bottom: 0; }
 .cmp-mf-structure {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: 633fr 527fr;
   gap: var(--spacing-40);
-  padding: var(--spacing-24);
-  border-radius: var(--radius-16);
-  background: var(--color-white);
+  align-items: start;
 }
 .cmp-mf-structure img { display: block; width: 100%; height: auto; }
 
