@@ -846,9 +846,10 @@
 /* 페이지 모음 배너 바로 다음 섹션 — 배너와 붙지 않게 위쪽 간격 */
 .cmp-bnr-full + .cmp-section { margin-top: var(--spacing-80); }
 
-/* 태블릿 화면 속 이미지를 18px 키움 (좌우 9px씩, 넘치는 부분은 화면 영역에서 잘림) */
-.cmp-target-mockup__screen img {
-  width: calc(100% + 18px);
-  max-width: none;
-  margin-left: -9px;
+/* 태블릿 화면 — 스크롤바가 차지하던 오른쪽 흰 띠를 없애 이미지가 베젤까지 꽉 차게 함
+   (스크롤은 그대로 되고, 스크롤바만 숨김) */
+.cmp-target-mockup__screen {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
 }
+.cmp-target-mockup__screen::-webkit-scrollbar { display: none; width: 0; }
