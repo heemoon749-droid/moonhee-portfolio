@@ -27,7 +27,7 @@
     /* 카드 인덱스 기반 이동 — 직접 보간해 부드럽게 넘김 */
     const cards = Array.from(track.querySelectorAll('.cmp-gallery__card'));
     const AUTO_INTERVAL = 2500;   // 자동 넘김 간격(ms)
-    const SLIDE_DURATION = 900;   // 한 장 넘어가는 시간(ms)
+    const SLIDE_DURATION = 1200;  // 끝까지 넘어가는 시간(ms)
     const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     let currentIndex = 0;
     let rafId = null;
@@ -51,13 +51,10 @@
       rafId = requestAnimationFrame(tick);
     };
 
-    /* 정지 위치는 세 곳: 처음 → 한 장 넘긴 자리 → 끝. 끝을 보여준 뒤 처음으로 되돌아옴 */
+    /* 정지 위치는 두 곳: 처음 ↔ 끝. 한 번에 끝까지 넘긴 뒤 처음으로 되돌아옴 */
     const getStops = () => {
       const max = Math.max(0, track.scrollWidth - track.clientWidth);
-      const step = cards.length > 1 ? cards[1].offsetLeft - cards[0].offsetLeft : max;
-      if (max <= 1) return [0];
-      if (step >= max - 1) return [0, max];
-      return [0, step, max];
+      return max <= 1 ? [0] : [0, max];
     };
 
     const scrollToCard = (dir) => {
