@@ -28,9 +28,6 @@
 }
 .cmp-mf-note--landing { right: 2%; top: 28%; animation-delay: 2.4s; }
 .cmp-mf-note--editor  { left: 4%; bottom: 20%; max-width: none; animation-delay: 0s; }
-@media (prefers-reduced-motion: reduce) {
-  .cmp-mf-note { animation: none; }
-}
 
 /* ---------- Part marker ---------- */
 .cmp-part-marker {
@@ -213,9 +210,6 @@
   height: auto;
   pointer-events: none;
   animation: cmp-float 3.6s ease-in-out infinite;
-}
-@media (prefers-reduced-motion: reduce) {
-  .cmp-mf-landing__hint { animation: none; }
 }
 
 .cmp-mf-research,

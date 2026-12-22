@@ -28,7 +28,6 @@
     const cards = Array.from(track.querySelectorAll('.cmp-gallery__card'));
     const AUTO_INTERVAL = 2500;   // 자동 넘김 간격(ms)
     const SLIDE_DURATION = 1600;  // 끝까지 넘어가는 시간(ms)
-    const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     let currentIndex = 0;
     let rafId = null;
 
@@ -61,7 +60,6 @@
 
     const animateTo = (left) => {
       if (anim) settle(visualLeft(performance.now()).left);
-      if (reduceMotion) { track.scrollLeft = left; return; }
       const from = track.scrollLeft;
       const delta = left - from;
       if (Math.abs(delta) < 1) return;

@@ -835,9 +835,6 @@
   pointer-events: none;
   animation: cmp-float 3.6s ease-in-out infinite;
 }
-@media (prefers-reduced-motion: reduce) {
-  .cmp-target-mockup__hint { animation: none; }
-}
 @media (max-width: 1023px) {
   .cmp-section > .cmp-target-mockup { margin-inline: var(--layout-padding-table); }
   .cmp-target-mockup__hint { right: 0; }
